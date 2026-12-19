@@ -1,0 +1,17 @@
+{
+  "sources": [
+    {
+      "name": "Au1rxx",
+      "url": "https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/output/singbox.json",
+      "format": "sing-box"
+    },
+    {
+      "name": "Free Nodes Radar",
+      "url": "https://radarhub.top/sing-box.json",
+      "format": "sing-box"
+    }
+  ],
+  "tcp_test_timeout_seconds": 3,
+  "max_workers": 120,
+  "max_publish_nodes": 1200
+}
