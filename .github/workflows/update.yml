@@ -1,6 +1,12 @@
 name: Update proxy subscription
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "sources.json"
+      - "scripts/**"
+      - ".github/workflows/update.yml"
   schedule:
     - cron: "*/30 * * * *"
   workflow_dispatch:
