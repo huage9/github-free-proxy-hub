@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-20T11:52:27Z",
+  "updated_at_utc": "2026-12-20T16:58:20Z",
   "sources": [
     {
       "source": "Au1rxx",
-      "found": 1299,
+      "found": 1296,
       "status": "ok"
     },
     {
@@ -12,9 +12,9 @@
       "status": "ok"
     }
   ],
-  "unique_candidates": 1722,
-  "tcp_checked": 1518,
+  "unique_candidates": 1719,
+  "tcp_checked": 1515,
   "published": 1200,
-  "tcp_reachable": 1518,
+  "tcp_reachable": 1514,
   "udp_not_tcp_probed": 204
 }
