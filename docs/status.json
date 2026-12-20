@@ -1,20 +1,20 @@
 {
-  "updated_at_utc": "2026-12-19T21:55:21Z",
+  "updated_at_utc": "2026-12-20T00:33:21Z",
   "sources": [
     {
       "source": "Au1rxx",
-      "found": 1237,
+      "found": 1236,
       "status": "ok"
     },
     {
       "source": "Free Nodes Radar",
-      "found": 380,
+      "found": 408,
       "status": "ok"
     }
   ],
-  "unique_candidates": 1617,
-  "tcp_checked": 1433,
+  "unique_candidates": 1644,
+  "tcp_checked": 1448,
   "published": 1200,
-  "tcp_reachable": 1431,
-  "udp_not_tcp_probed": 184
+  "tcp_reachable": 1448,
+  "udp_not_tcp_probed": 196
 }
