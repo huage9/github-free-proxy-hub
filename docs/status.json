@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-22T23:04:48Z",
+  "updated_at_utc": "2026-12-23T03:19:25Z",
   "method": "upstream-curated feeds; no TCP-only proxy-validity claims",
   "sources": [
     {
@@ -13,13 +13,13 @@
     {
       "source": "Au1rxx - curated alive nodes",
       "quality_claim": "upstream curated/verified feed; regional results may differ",
-      "found": 1263,
-      "duplicates": 737,
+      "found": 1216,
+      "duplicates": 784,
       "ignored_non_node_entries": 3,
       "status": "ok"
     }
   ],
-  "unique_candidates": 1697,
+  "unique_candidates": 1650,
   "published": 1000,
   "source_priority": "sources.json order; first source has priority",
   "client_validation": "Use the 自动选择 urltest group from your own network. Upstream tests may differ by country, ISP and client version."
