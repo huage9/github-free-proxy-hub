@@ -1,25 +1,25 @@
 {
-  "updated_at_utc": "2026-12-27T02:33:55Z",
+  "updated_at_utc": "2026-12-27T09:27:55Z",
   "method": "upstream-curated feeds; no TCP-only proxy-validity claims",
   "sources": [
     {
       "source": "Free Nodes Radar - recommended tested nodes",
       "quality_claim": "upstream reports real HTTPS proxy tests; regional results may differ",
-      "found": 496,
-      "duplicates": 4,
-      "ignored_non_node_entries": 22,
+      "found": 494,
+      "duplicates": 6,
+      "ignored_non_node_entries": 23,
       "status": "ok"
     },
     {
       "source": "Au1rxx - curated alive nodes",
       "quality_claim": "upstream curated/verified feed; regional results may differ",
-      "found": 1354,
-      "duplicates": 645,
+      "found": 1435,
+      "duplicates": 565,
       "ignored_non_node_entries": 3,
       "status": "ok"
     }
   ],
-  "unique_candidates": 1850,
+  "unique_candidates": 1929,
   "published": 1000,
   "source_priority": "sources.json order; first source has priority",
   "client_validation": "Use the 自动选择 urltest group from your own network. Upstream tests may differ by country, ISP and client version."
