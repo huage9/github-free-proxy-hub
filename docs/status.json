@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-28T08:05:43Z",
+  "updated_at_utc": "2026-12-28T18:59:50Z",
   "method": "upstream-curated feeds; no TCP-only proxy-validity claims",
   "sources": [
     {
@@ -7,22 +7,22 @@
       "quality_claim": "upstream reports real HTTPS proxy tests; regional results may differ",
       "found": 494,
       "duplicates": 6,
-      "ignored_non_node_entries": 20,
+      "ignored_non_node_entries": 23,
       "status": "ok"
     },
     {
       "source": "Au1rxx - curated alive nodes",
       "quality_claim": "upstream curated/verified feed; regional results may differ",
-      "found": 1466,
-      "duplicates": 534,
+      "found": 1472,
+      "duplicates": 527,
       "ignored_non_node_entries": 3,
       "status": "ok"
     }
   ],
-  "unique_candidates": 1960,
+  "unique_candidates": 1966,
   "published": 1000,
-  "xray_share_links": 932,
-  "xray_excluded": 68,
+  "xray_share_links": 942,
+  "xray_excluded": 58,
   "source_priority": "sources.json order; first source has priority",
   "client_validation": "Upstream tests may differ by country, ISP and client version. Xray output excludes unsupported protocols/settings."
 }
