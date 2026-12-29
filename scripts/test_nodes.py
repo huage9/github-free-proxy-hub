@@ -46,8 +46,8 @@ def free_port():
 def test_one(item, sing_box):
     node = dict(item)
     tag = node.pop("tag", "candidate")
-    node.pop("_source", None)
-    node.pop("_quality", None)
+    source = node.pop("_source", None)
+    quality = node.pop("_quality", None)
     node.pop("_test", None)
     node["tag"] = "candidate"
     port = free_port()
@@ -81,6 +81,10 @@ def test_one(item, sing_box):
                     code = result.stdout.strip()
                     if result.returncode == 0 and code in ("200", "204"):
                         node["tag"] = tag
+                        if source is not None:
+                            node["_source"] = source
+                        if quality is not None:
+                            node["_quality"] = quality
                         return node, f"HTTP {code} via {url}"
                 except subprocess.TimeoutExpired:
                     continue
