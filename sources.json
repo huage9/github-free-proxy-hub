@@ -14,5 +14,7 @@
     }
   ],
   "fetch_timeout_seconds": 30,
-  "max_publish_nodes": 1000
+  "max_publish_nodes": 300,
+  "max_test_per_source": 150,
+  "test_concurrency": 16
 }
