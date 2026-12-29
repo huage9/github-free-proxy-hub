@@ -157,34 +157,23 @@ def xray_uri(node):
 
 
 def main():
-    nodes, seen, stats = [], set(), []
-    for source in CFG["sources"]:
-        name, trust_label = source.get("name", source["url"]), source.get("quality", "public")
-        try:
-            data = fetch_json(source["url"])
-            candidates = data.get("outbounds", []) if isinstance(data, dict) else []
-            found, duplicates, invalid = 0, 0, 0
-            for raw in candidates:
-                if not is_node(raw):
-                    invalid += 1
-                    continue
-                node = dict(raw)
-                signature = json.dumps({k: v for k, v in node.items() if k != "tag"}, sort_keys=True, ensure_ascii=False)
-                if signature in seen:
-                    duplicates += 1
-                    continue
-                seen.add(signature)
-                node["_source"], node["_quality"] = name, trust_label
-                nodes.append(node)
-                found += 1
-            stats.append({"source": name, "quality_claim": trust_label, "found": found,
-                          "duplicates": duplicates, "ignored_non_node_entries": invalid, "status": "ok"})
-        except Exception as exc:
-            stats.append({"source": name, "quality_claim": trust_label, "found": 0, "status": "error: " + str(exc)[:180]})
+    tested_path = ROOT / "docs" / "tested-nodes.json"
+    report_path = ROOT / "docs" / "test-report.json"
+    if not tested_path.exists() or not report_path.exists():
+        raise SystemExit("Missing successful end-to-end test results; refusing to publish")
+    tested_data = json.loads(tested_path.read_text(encoding="utf-8"))
+    test_report = json.loads(report_path.read_text(encoding="utf-8"))
+    nodes = tested_data.get("outbounds", [])
+    stats = test_report.get("sources", [])
+    if not nodes:
+        raise SystemExit("No proxy passed end-to-end tests; refusing to publish")
+    if len(nodes) != int(test_report.get("passed", -1)):
+        raise SystemExit("Test report and tested node list disagree; refusing to publish")
 
     output_nodes, used_tags, xray_uris = [], set(), []
     for i, node in enumerate(nodes[:MAX_NODES], 1):
         source, quality = node.pop("_source"), node.pop("_quality")
+        node.pop("_test", None)
         tag = clean_tag(f"{source}-{node.get('tag')}", f"node-{i}")
         base, suffix = tag, 2
         while tag in used_tags:
@@ -211,12 +200,13 @@ def main():
     XRAY_OUT.write_text(base64.b64encode("\n".join(xray_uris).encode()).decode() + "\n", encoding="utf-8")
     report = {
         "updated_at_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
-        "method": "upstream-curated feeds; no TCP-only proxy-validity claims",
-        "sources": stats, "unique_candidates": len(nodes), "published": len(tags),
+        "method": "only nodes passing sing-box SOCKS5-to-HTTPS end-to-end tests are published",
+        "sources": stats, "tested_candidates": test_report.get("candidate_count", 0), "passed_end_to_end": test_report.get("passed", 0), "published": len(tags),
         "xray_share_links": len(xray_uris),
         "xray_excluded": len(tags) - len(xray_uris),
         "source_priority": "sources.json order; first source has priority",
-        "client_validation": "Upstream tests may differ by country, ISP and client version. Xray output excludes unsupported protocols/settings."
+        "client_validation": "GitHub runner success is not a guarantee of reachability from Guangzhou. Complete local v2rayN validation is required; Xray output excludes unsupported protocols/settings.",
+        "test_report": "test-report.json"
     }
     (ROOT / "docs" / "status.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(report, ensure_ascii=False, indent=2))
