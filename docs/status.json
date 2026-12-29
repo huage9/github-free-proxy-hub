@@ -1,27 +1,27 @@
 {
-  "updated_at_utc": "2026-12-29T04:45:31Z",
+  "updated_at_utc": "2026-12-29T10:03:13Z",
   "method": "sing-box HTTPS tests feed the sing-box JSON; v2rayN/Xray links are additionally restricted to nodes passing Xray Core HTTPS end-to-end tests",
   "sources": [
     {
       "source": "Free Nodes Radar - recommended tested nodes",
       "candidates_selected": 150,
-      "duplicates": 9,
+      "duplicates": 8,
       "invalid": 23,
       "fetch": "ok"
     },
     {
       "source": "Au1rxx - curated alive nodes",
       "candidates_selected": 150,
-      "duplicates": 520,
+      "duplicates": 517,
       "invalid": 3,
       "fetch": "ok"
     }
   ],
   "tested_candidates": 300,
-  "passed_end_to_end": 292,
-  "published": 292,
-  "xray_share_links": 253,
-  "xray_excluded": 39,
+  "passed_end_to_end": 296,
+  "published": 296,
+  "xray_share_links": 250,
+  "xray_excluded": 46,
   "source_priority": "sources.json order; first source has priority",
   "client_validation": "Both Core tests run from GitHub-hosted runner and do not guarantee reachability from Guangzhou or any specific ISP. Xray output contains only nodes passing Xray Core tests; local v2rayN validation remains necessary.",
   "test_report": "test-report.json"
