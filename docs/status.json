@@ -1,28 +1,28 @@
 {
-  "updated_at_utc": "2026-12-29T02:24:13Z",
-  "method": "upstream-curated feeds; no TCP-only proxy-validity claims",
+  "updated_at_utc": "2026-12-29T03:44:11Z",
+  "method": "only nodes passing sing-box SOCKS5-to-HTTPS end-to-end tests are published",
   "sources": [
     {
       "source": "Free Nodes Radar - recommended tested nodes",
-      "quality_claim": "upstream reports real HTTPS proxy tests; regional results may differ",
-      "found": 491,
+      "candidates_selected": 150,
       "duplicates": 9,
-      "ignored_non_node_entries": 23,
-      "status": "ok"
+      "invalid": 23,
+      "fetch": "ok"
     },
     {
       "source": "Au1rxx - curated alive nodes",
-      "quality_claim": "upstream curated/verified feed; regional results may differ",
-      "found": 1479,
+      "candidates_selected": 150,
       "duplicates": 520,
-      "ignored_non_node_entries": 3,
-      "status": "ok"
+      "invalid": 3,
+      "fetch": "ok"
     }
   ],
-  "unique_candidates": 1970,
-  "published": 1000,
-  "xray_share_links": 946,
-  "xray_excluded": 54,
+  "tested_candidates": 300,
+  "passed_end_to_end": 292,
+  "published": 292,
+  "xray_share_links": 261,
+  "xray_excluded": 31,
   "source_priority": "sources.json order; first source has priority",
-  "client_validation": "Upstream tests may differ by country, ISP and client version. Xray output excludes unsupported protocols/settings."
+  "client_validation": "GitHub runner success is not a guarantee of reachability from Guangzhou. Complete local v2rayN validation is required; Xray output excludes unsupported protocols/settings.",
+  "test_report": "test-report.json"
 }

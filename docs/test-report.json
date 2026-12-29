@@ -1,0 +1,32 @@
+{
+  "updated_at_utc": "2026-12-29T03:44:11Z",
+  "method": "sing-box process + SOCKS5 + HTTPS GET through each proxy; TCP-only checks are not accepted",
+  "candidate_count": 300,
+  "passed": 292,
+  "failed": 8,
+  "concurrency": 16,
+  "sources": [
+    {
+      "source": "Free Nodes Radar - recommended tested nodes",
+      "candidates_selected": 150,
+      "duplicates": 9,
+      "invalid": 23,
+      "fetch": "ok"
+    },
+    {
+      "source": "Au1rxx - curated alive nodes",
+      "candidates_selected": 150,
+      "duplicates": 520,
+      "invalid": 3,
+      "fetch": "ok"
+    }
+  ],
+  "failure_categories": {
+    "proxy HTTPS request failed": 8
+  },
+  "test_urls": [
+    "https://www.gstatic.com/generate_204",
+    "https://cp.cloudflare.com/generate_204"
+  ],
+  "regional_note": "GitHub-hosted runner tests only establish reachability from GitHub's network. Guangzhou ISP/device verification is still required."
+}
