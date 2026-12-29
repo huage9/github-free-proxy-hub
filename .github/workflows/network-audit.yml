@@ -1,0 +1,44 @@
+name: Independent network and ASN audit
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: independent-network-audit
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout exact source revision
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install route diagnostic utility
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y traceroute
+      - name: Install Xray Core
+        run: |
+          curl -fL --retry 3 -o /tmp/Xray-linux-64.zip https://github.com/XTLS/Xray-core/releases/download/v26.10.21/Xray-linux-64.zip
+          python -m zipfile -e /tmp/Xray-linux-64.zip /tmp/xray
+          sudo install -m 0755 /tmp/xray/xray /usr/local/bin/xray
+          xray version
+      - name: Run independent network audit
+        run: python audit/network_diagnostics.py
+      - name: Upload audit reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: independent-network-audit-${{ github.run_number }}
+          path: |
+            network-audit-report.json
+            network-audit-report.csv
+          if-no-files-found: error
+          retention-days: 30
