@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Re-test cloud-Xray-passed nodes: raw TCP reachability plus Xray HTTPS."""
-import concurrent.futures, csv, json, shutil, socket, time
+import concurrent.futures, csv, json, shutil, socket, sys, time
 from pathlib import Path
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
 from test_xray import test_one, xray_uri
 
-ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "docs" / "tested-nodes.json"
 WORKERS, TCP_TIMEOUT = 8, 8
 
