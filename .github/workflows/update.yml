@@ -39,7 +39,7 @@ jobs:
         run: python scripts/test_nodes.py
       - name: Install Xray Core
         run: |
-          curl -fL --retry 3 -o /tmp/Xray-linux-64.zip https://github.com/XTLS/Xray-core/releases/latest/download/Xray-linux-64.zip
+          curl -fL --retry 3 -o /tmp/Xray-linux-64.zip https://github.com/XTLS/Xray-core/releases/download/v26.10.10/Xray-linux-64.zip
           python -m zipfile -e /tmp/Xray-linux-64.zip /tmp/xray
           sudo install -m 0755 /tmp/xray/xray /usr/local/bin/xray
           xray version
