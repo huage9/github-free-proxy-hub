@@ -99,10 +99,10 @@ def outbound_for(node):
             {"address": host, "port": port, "password": node["password"]}
         ]}, "streamSettings": stream}
     if typ == "shadowsocks":
-        return {"protocol": "shadowsocks", "settings": {"servers": [
-            {"address": host, "port": port, "method": node["method"],
-             "password": node["password"]}
-        ]}}
+        return {"protocol": "shadowsocks", "settings": {
+            "address": host, "port": port, "method": node["method"],
+            "password": node["password"]
+        }}
     return None
 
 def test_one(node, xray):
