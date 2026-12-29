@@ -1,0 +1,40 @@
+name: Re-test cloud-passed nodes (TCP + Xray HTTPS)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cloud-node-retest
+  cancel-in-progress: false
+
+jobs:
+  retest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - name: Checkout current candidates
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Xray Core
+        run: |
+          curl -fL --retry 3 -o /tmp/Xray-linux-64.zip https://github.com/XTLS/Xray-core/releases/download/v26.10.21/Xray-linux-64.zip
+          python -m zipfile -e /tmp/Xray-linux-64.zip /tmp/xray
+          sudo install -m 0755 /tmp/xray/xray /usr/local/bin/xray
+          xray version
+      - name: Re-test TCP and Xray HTTPS
+        run: python audit/retest_cloud_nodes.py
+      - name: Upload per-node reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: cloud-node-retest-${{ github.run_number }}
+          path: |
+            retest-report.json
+            retest-report.csv
+          if-no-files-found: error
+          retention-days: 30
