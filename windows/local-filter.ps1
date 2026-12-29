@@ -82,7 +82,7 @@ function Make-ShareUri($n){
   if($tls.reality -and $tls.reality.enabled){$p.security="reality";$p.pbk=[string]$tls.reality.public_key;if($tls.reality.short_id){$p.sid=[string]$tls.reality.short_id};if($tls.utls -and $tls.utls.fingerprint){$p.fp=[string]$tls.utls.fingerprint}}
   elseif($tls.enabled){$p.security="tls";if($tls.utls -and $tls.utls.fingerprint){$p.fp=[string]$tls.utls.fingerprint}}else{$p.security="none"}
   if($tls.server_name){$p.sni=[string]$tls.server_name};if($n.flow){$p.flow=[string]$n.flow}
-  $q=@($p.Keys|ForEach-Object{(Enc([string]$_))+"="+(Enc([string]$p[$_])}) -join "&"
+  $q=(@($p.Keys|ForEach-Object{(Enc([string]$_))+"="+(Enc([string]$p[$_]))}) -join "&")
   return "vless://"+(Enc([string]$n.uuid))+"@"+$host+":"+$port+"?"+$q+"#"+$tag
  }
  if($type -eq "trojan"){
@@ -100,7 +100,7 @@ try{
  $xray=Find-Xray;Write-Host ("Using Xray Core: "+$xray);Write-Host "Downloading candidate nodes..."
  $data=Invoke-RestMethod -Uri $NodesUrl -TimeoutSec 30
  $nodes=@($data.outbounds|Where-Object{$_.type -in @("shadowsocks","vless","vmess","trojan") -and $_.server -and $_.server_port -ge 1 -and $_.server_port -le 65535 -and $_._xray_test.result -eq "pass"})
- if($nodes.Count -eq 0){throw "No supported Shadowsocks nodes found in tested-nodes.json."}
+ if($nodes.Count -eq 0){throw "No Xray-compatible cloud-passing nodes found in tested-nodes.json."}
  $rows=New-Object System.Collections.Generic.List[object];$uris=New-Object System.Collections.Generic.List[string]
  $tcpCount=0;$passCount=0;$i=0
  foreach($n in $nodes){
