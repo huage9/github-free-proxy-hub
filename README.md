@@ -39,7 +39,7 @@ GitHub Actions 每小时第 17、47 分触发一次（约每 30 分钟）；GitH
 
 ## Windows 本地检测（验证你所在网络的真实可用性）
 
-GitHub Actions 云端测试不能代表广州本地网络。仓库提供 Windows 脚本：先测 TCP，再调用本机 Xray Core 验证代理 HTTPS，只把通过测试的节点生成独立订阅。结果只保存在本机，不会上传 GitHub。
+GitHub Actions 云端测试不能代表广州本地网络。仓库提供 Windows 二次筛选脚本：只选取云端 Xray 测试通过的 SS、VLESS、VMess、Trojan 节点，再从本机网络测试 TCP 并调用本机 Xray Core 验证代理 HTTPS；只有本地 HTTPS 通过的节点才进入独立 v2rayN 订阅。Hysteria2/TUIC 不属于 Xray 支持范围，不会被误判为本地失败。候选文件和云端报告不受本地筛选影响；本地报告与订阅只保存在本机，不会上传 GitHub。
 
 - [Windows 使用说明](windows/README.md)
 - [本地检测脚本](windows/local-filter.ps1)
