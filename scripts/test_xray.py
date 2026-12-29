@@ -158,7 +158,7 @@ def main():
         raise SystemExit("xray executable not found")
     data = json.loads(NODES_PATH.read_text(encoding="utf-8"))
     nodes = data.get("outbounds", [])
-    passed, failures = 0, {}
+    passed, failures, failure_samples = 0, {}, []
     eligible = [n for n in nodes if xray_uri(n)]
     if not eligible:
         raise SystemExit("No Xray-exportable candidates")
@@ -176,13 +176,15 @@ def main():
             else:
                 key = detail.split(":")[0][:100]
                 failures[key] = failures.get(key, 0) + 1
+                if len(failure_samples) < 8:
+                    failure_samples.append({"tag": node.get("tag", "unknown"), "type": node.get("type"), "detail": detail[:500]})
 
     NODES_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     report = {
         "updated_at_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         "method": "Xray Core local SOCKS inbound + HTTPS request through each Xray-exportable outbound",
         "eligible": len(eligible), "passed": passed, "failed": len(eligible) - passed,
-        "concurrency": WORKERS, "failure_categories": failures, "test_urls": TEST_URLS,
+        "concurrency": WORKERS, "failure_categories": failures, "failure_samples": failure_samples, "test_urls": TEST_URLS,
         "regional_note": "This test runs from GitHub-hosted runner only; it does not prove reachability from Guangzhou or any specific ISP."
     }
     XRAY_REPORT_PATH.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
