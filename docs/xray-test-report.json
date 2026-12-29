@@ -1,0 +1,59 @@
+{
+  "updated_at_utc": "2026-12-29T04:41:51Z",
+  "method": "Xray Core local SOCKS inbound + HTTPS request through each Xray-exportable outbound",
+  "eligible": 260,
+  "passed": 172,
+  "failed": 88,
+  "concurrency": 8,
+  "failure_categories": {
+    "Xray exited": 86,
+    "Xray HTTPS proxy request failed": 2
+  },
+  "failure_samples": [
+    {
+      "tag": "🇩🇪 Germany 002",
+      "type": "vless",
+      "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:12.635995 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-udk9r76z/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-udk9r76z/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLE"
+    },
+    {
+      "tag": "🇩🇪 Germany 003",
+      "type": "vless",
+      "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:12.631785 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-uk5ekqmk/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-uk5ekqmk/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLE"
+    },
+    {
+      "tag": "🇩🇪 Germany 004",
+      "type": "vmess",
+      "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:12.645332 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-w9pmnrmx/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-w9pmnrmx/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vmess > common/errors: The feature VMe"
+    },
+    {
+      "tag": "🇩🇪 Germany 007",
+      "type": "vmess",
+      "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:12.678565 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-77ky194g/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-77ky194g/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vmess > common/errors: The feature VMe"
+    },
+    {
+      "tag": "🇩🇪 Germany 014",
+      "type": "vmess",
+      "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:14.031357 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-p2or6hk_/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-p2or6hk_/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vmess > common/errors: The feature VMe"
+    },
+    {
+      "tag": "🇩🇪 Germany 018",
+      "type": "vmess",
+      "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:15.021104 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-qzchm4pd/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-qzchm4pd/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vmess > common/errors: The feature VMe"
+    },
+    {
+      "tag": "🇩🇪 Germany 019",
+      "type": "vmess",
+      "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:15.034698 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-j0vborrq/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-j0vborrq/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vmess > common/errors: The feature VMe"
+    },
+    {
+      "tag": "🇩🇪 Germany 021",
+      "type": "vless",
+      "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:15.337670 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-q9vi253z/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-q9vi253z/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLE"
+    }
+  ],
+  "test_urls": [
+    "https://www.gstatic.com/generate_204",
+    "https://cp.cloudflare.com/generate_204"
+  ],
+  "regional_note": "This test runs from GitHub-hosted runner only; it does not prove reachability from Guangzhou or any specific ISP."
+}

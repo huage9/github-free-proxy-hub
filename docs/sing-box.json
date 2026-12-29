@@ -1706,14 +1706,6 @@
     {
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "server": "199.189.85.72",
-      "server_port": 19999,
-      "type": "shadowsocks",
-      "tag": "Au1rxx---curated-alive-nodes-shadowsocks-2175252805"
-    },
-    {
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "server": "141.164.37.134",
       "server_port": 19999,
       "type": "shadowsocks",
@@ -3558,7 +3550,6 @@
         "Au1rxx---curated-alive-nodes-shadowsocks-2174909799",
         "Au1rxx---curated-alive-nodes-shadowsocks-2174909849",
         "Au1rxx---curated-alive-nodes-shadowsocks-2175252706",
-        "Au1rxx---curated-alive-nodes-shadowsocks-2175252805",
         "Au1rxx---curated-alive-nodes-shadowsocks-2175252826",
         "Au1rxx---curated-alive-nodes-shadowsocks-2176858570",
         "Au1rxx---curated-alive-nodes-shadowsocks-2177314635",
@@ -3861,7 +3852,6 @@
         "Au1rxx---curated-alive-nodes-shadowsocks-2174909799",
         "Au1rxx---curated-alive-nodes-shadowsocks-2174909849",
         "Au1rxx---curated-alive-nodes-shadowsocks-2175252706",
-        "Au1rxx---curated-alive-nodes-shadowsocks-2175252805",
         "Au1rxx---curated-alive-nodes-shadowsocks-2175252826",
         "Au1rxx---curated-alive-nodes-shadowsocks-2176858570",
         "Au1rxx---curated-alive-nodes-shadowsocks-2177314635",

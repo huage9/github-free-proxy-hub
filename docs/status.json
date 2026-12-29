@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-29T03:44:11Z",
-  "method": "only nodes passing sing-box SOCKS5-to-HTTPS end-to-end tests are published",
+  "updated_at_utc": "2026-12-29T04:41:51Z",
+  "method": "sing-box HTTPS tests feed the sing-box JSON; v2rayN/Xray links are additionally restricted to nodes passing Xray Core HTTPS end-to-end tests",
   "sources": [
     {
       "source": "Free Nodes Radar - recommended tested nodes",
@@ -18,11 +18,11 @@
     }
   ],
   "tested_candidates": 300,
-  "passed_end_to_end": 292,
-  "published": 292,
-  "xray_share_links": 261,
-  "xray_excluded": 31,
+  "passed_end_to_end": 291,
+  "published": 291,
+  "xray_share_links": 172,
+  "xray_excluded": 119,
   "source_priority": "sources.json order; first source has priority",
-  "client_validation": "GitHub runner success is not a guarantee of reachability from Guangzhou. Complete local v2rayN validation is required; Xray output excludes unsupported protocols/settings.",
+  "client_validation": "Both Core tests run from GitHub-hosted runner and do not guarantee reachability from Guangzhou or any specific ISP. Xray output contains only nodes passing Xray Core tests; local v2rayN validation remains necessary.",
   "test_report": "test-report.json"
 }
