@@ -86,7 +86,7 @@ function Make-ShareUri($n){
   return "vless://"+(Enc([string]$n.uuid))+"@"+$host+":"+$port+"?"+$q+"#"+$tag
  }
  if($type -eq "trojan"){
-  $p.security="tls";if($tls.server_name){$p.sni=[string]$tls.server_name};$q=@($p.Keys|ForEach-Object{(Enc([string]$_))+"="+(Enc([string]$p[$_])}) -join "&"
+  $p.security="tls";if($tls.server_name){$p.sni=[string]$tls.server_name};$q=(@($p.Keys|ForEach-Object{(Enc([string]$_))+"="+(Enc([string]$p[$_]))}) -join "&")
   return "trojan://"+(Enc([string]$n.password))+"@"+$host+":"+$port+"?"+$q+"#"+$tag
  }
  if($type -eq "vmess"){
