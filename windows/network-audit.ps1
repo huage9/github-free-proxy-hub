@@ -3,12 +3,21 @@
 param(
   [string]$NodesUrl="https://huage9.github.io/github-free-proxy-hub/tested-nodes.json",
   [int]$TcpTimeoutMs=8000,
-  [string]$OutputDirectory=$PSScriptRoot,
+  [string]$OutputDirectory="",
   [string]$XrayPath="",
   [switch]$ResetReport
 )
 $ErrorActionPreference="Stop"
 $ProgressPreference="Continue"
+if([string]::IsNullOrWhiteSpace($OutputDirectory)){
+  $OutputDirectory=Split-Path -Parent $PSCommandPath
+  if([string]::IsNullOrWhiteSpace($OutputDirectory)){
+    $OutputDirectory=[Environment]::GetFolderPath("Desktop")
+  }
+}
+if([string]::IsNullOrWhiteSpace($OutputDirectory)){
+  throw "OutputDirectory is empty. Pass -OutputDirectory with a valid folder path."
+}
 function ConvertTo-Canonical($value) {
   if($null -eq $value){return $null}
   if($value -is [System.Collections.IDictionary]) {
