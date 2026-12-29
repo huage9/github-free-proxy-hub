@@ -35,15 +35,23 @@ jobs:
           tar -xzf /tmp/sing-box.tar.gz -C /tmp
           sudo install -m 0755 /tmp/sing-box-1.13.0-linux-amd64/sing-box /usr/local/bin/sing-box
           sing-box version
-      - name: Test every selected proxy through HTTPS
+      - name: Test every selected proxy through HTTPS with sing-box
         run: python scripts/test_nodes.py
+      - name: Install Xray Core
+        run: |
+          curl -fL --retry 3 -o /tmp/Xray-linux-64.zip https://github.com/XTLS/Xray-core/releases/latest/download/Xray-linux-64.zip
+          python -m zipfile -e /tmp/Xray-linux-64.zip /tmp/xray
+          sudo install -m 0755 /tmp/xray/xray /usr/local/bin/xray
+          xray version
+      - name: Test Xray-compatible nodes through Xray Core HTTPS
+        run: python scripts/test_xray.py
       - name: Build subscriptions from passed nodes only
         run: python scripts/build.py
       - name: Commit generated subscription
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/sing-box.json docs/v2rayn.txt docs/status.json docs/test-report.json docs/tested-nodes.json
+          git add docs/sing-box.json docs/v2rayn.txt docs/status.json docs/test-report.json docs/xray-test-report.json docs/tested-nodes.json
           if git diff --cached --quiet; then
             echo "No subscription changes."
           else
