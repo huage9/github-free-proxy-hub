@@ -46,6 +46,9 @@ def free_port():
 def test_one(item, sing_box):
     node = dict(item)
     tag = node.pop("tag", "candidate")
+    node.pop("_source", None)
+    node.pop("_quality", None)
+    node.pop("_test", None)
     node["tag"] = "candidate"
     port = free_port()
     config = {
