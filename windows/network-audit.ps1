@@ -106,7 +106,8 @@ function Test-XrayHttps($n,$exe) {
     $result=& $curl.Source --silent --show-error --output NUL --write-out "%{http_code}" --proxy ("socks5h://127.0.0.1:"+$port) --connect-timeout 5 --max-time 9 "https://www.gstatic.com/generate_204" 2>&1
     $code=[string]($result|Select-Object -Last 1)
     if($LASTEXITCODE -eq 0 -and $code.Trim() -in @("200","204")){return @{ok=$true;detail=("HTTP "+$code.Trim())}}
-    return @{ok=$false;detail=("HTTPS failed; curl exit="+$LASTEXITCODE+"; "+([string]::Join(" ",@($result)|Select-Object -First 2)))}
+    $detailText=(@($result | Select-Object -First 2) -join " ")
+    return @{ok=$false;detail=("HTTPS failed; curl exit="+$LASTEXITCODE+"; "+$detailText)}
   }catch{return @{ok=$false;detail=$_.Exception.Message}}
   finally{if($proc -and -not $proc.HasExited){Stop-Process -Id $proc.Id -Force -ErrorAction SilentlyContinue};Remove-Item -LiteralPath $dir -Recurse -Force -ErrorAction SilentlyContinue}
 }
