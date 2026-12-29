@@ -44,8 +44,8 @@ function Test-Proxy($n,$exe){
  $port=FreePort;$cfg=@{log=@{loglevel="warning"};inbounds=@(@{listen="127.0.0.1";port=$port;protocol="socks";settings=@{auth="noauth";udp=$false}});outbounds=@($out,@{protocol="freedom";tag="direct"})}
  $dir=Join-Path ([IO.Path]::GetTempPath()) ([guid]::NewGuid().ToString("N"));New-Item -ItemType Directory $dir|Out-Null;$proc=$null
  try{
-  $file=Join-Path $dir "config.json";$cfg|ConvertTo-Json -Depth 80|Set-Content $file -Encoding UTF8
-  $proc=Start-Process -FilePath $exe -ArgumentList @("run","-c",$file) -PassThru -WindowStyle Hidden -RedirectStandardOutput (Join-Path $dir "out.log") -RedirectStandardError (Join-Path $dir "err.log")
+  $file=Join-Path $dir "config.json";[IO.File]::WriteAllText($file,($cfg|ConvertTo-Json -Depth 80),(New-Object System.Text.UTF8Encoding($false)))
+  $argsLine='run -c "'+$file+'"';$proc=Start-Process -FilePath $exe -ArgumentList $argsLine -PassThru -WindowStyle Hidden -RedirectStandardOutput (Join-Path $dir "out.log") -RedirectStandardError (Join-Path $dir "err.log")
   Start-Sleep -Milliseconds 900;if($proc.HasExited){return @{ok=$false;detail="Xray启动失败"}}
   foreach($url in @("https://www.gstatic.com/generate_204","https://cp.cloudflare.com/generate_204")){
    $r=& curl.exe --silent --show-error --output NUL --write-out "%{http_code}" --proxy ("socks5h://127.0.0.1:"+$port) --connect-timeout 6 --max-time $HttpTimeoutSec $url 2>&1
