@@ -35,3 +35,18 @@ GitHub Actions 每小时第 17、47 分触发一次（约每 30 分钟）；GitH
 ## 安全提示
 
 节点由不可信第三方运营。避免通过免费节点登录银行、邮箱、社交账号或传输敏感信息；不要安装节点运营者提供的根证书或不明客户端。
+
+
+## Windows 本地检测（验证你所在网络的真实可用性）
+
+GitHub Actions 云端测试不能代表广州本地网络。仓库提供 Windows 脚本：先测 TCP，再调用本机 Xray Core 验证代理 HTTPS，只把通过测试的节点生成独立订阅。结果只保存在本机，不会上传 GitHub。
+
+- [Windows 使用说明](windows/README.md)
+- [本地检测脚本](windows/local-filter.ps1)
+
+快速开始：下载仓库 ZIP，解压后在 PowerShell 执行：
+
+    Set-ExecutionPolicy -Scope Process Bypass
+    .\\windows\\local-filter.ps1
+
+若找不到 Xray Core，请使用 -XrayPath 参数指定 v2rayN 中 xray.exe 的完整路径。
