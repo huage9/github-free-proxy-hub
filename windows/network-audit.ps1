@@ -4,10 +4,11 @@ param(
   [string]$NodesUrl="https://huage9.github.io/github-free-proxy-hub/tested-nodes.json",
   [int]$TcpTimeoutMs=8000,
   [string]$OutputDirectory=$PSScriptRoot,
-  [string]$XrayPath=""
+  [string]$XrayPath="",
+  [switch]$ResetReport
 )
 $ErrorActionPreference="Stop"
-$ProgressPreference="SilentlyContinue"
+$ProgressPreference="Continue"
 function ConvertTo-Canonical($value) {
   if($null -eq $value){return $null}
   if($value -is [System.Collections.IDictionary]) {
@@ -111,28 +112,110 @@ function Test-XrayHttps($n,$exe) {
   }catch{return @{ok=$false;detail=$_.Exception.Message}}
   finally{if($proc -and -not $proc.HasExited){Stop-Process -Id $proc.Id -Force -ErrorAction SilentlyContinue};Remove-Item -LiteralPath $dir -Recurse -Force -ErrorAction SilentlyContinue}
 }
+$ErrorActionPreference="Stop"
+if(-not(Test-Path -LiteralPath $OutputDirectory -PathType Container)){
+  New-Item -ItemType Directory -Path $OutputDirectory -Force | Out-Null
+}
+$path=Join-Path $OutputDirectory "local-network-audit.csv"
+if($ResetReport -and (Test-Path -LiteralPath $path)){
+  Remove-Item -LiteralPath $path -Force
+  Write-Host "Existing report removed because -ResetReport was specified."
+}
+Write-Host "Fetching candidate nodes: $NodesUrl"
 $data=Invoke-RestMethod -Uri $NodesUrl -TimeoutSec 45
 $nodes=@($data.outbounds|Where-Object{$_.type -in @("shadowsocks","vless","vmess","trojan") -and $_.server -and $_.server_port -gt 0 -and $_._xray_test.result -eq "pass"})
 if($nodes.Count -eq 0){throw "No cloud-Xray-passed Xray-compatible nodes found."}
 $xray=Get-XrayPath
 $xrayVersion=(& $xray version 2>&1 | Select-Object -First 1)
-$results=foreach($n in $nodes){
-  $tcp=Test-Tcp ([string]$n.server) ([int]$n.server_port)
-  try{$xr=Test-XrayHttps $n $xray}catch{$xr=@{ok=$false;detail=$_.Exception.Message}}
-  [pscustomobject]@{
-    tag=[string]$n.tag;type=[string]$n.type;server=[string]$n.server;port=[int]$n.server_port
-    config_sha256=Get-Fingerprint $n
-    tcp_reachable=$tcp
-    tcp_detail=$(if($tcp){"connected"}else{"connect timeout or failure"})
+Write-Host "Xray: $xray"
+Write-Host "Xray version: $xrayVersion"
+Write-Host "Candidates: $($nodes.Count)"
+Write-Host "Report: $path"
+$done=New-Object 'System.Collections.Generic.HashSet[string]'
+if(Test-Path -LiteralPath $path){
+  try {
+    foreach($oldRow in @(Import-Csv -LiteralPath $path)){
+      if($oldRow.config_sha256 -and $oldRow.server -and $oldRow.port -and $oldRow.type){
+        [void]$done.Add(([string]$oldRow.type+"|"+[string]$oldRow.server+"|"+[string]$oldRow.port+"|"+[string]$oldRow.config_sha256))
+      }
+    }
+  } catch {
+    throw "Existing CSV cannot be read. Move it aside or run with -ResetReport. Details: $($_.Exception.Message)"
+  }
+}
+$total=$nodes.Count
+$skipped=0
+$completed=0
+$tcpPassed=0
+$httpsPassed=0
+$started=Get-Date
+Write-Host "Resume enabled: existing completed rows will be skipped."
+for($index=0;$index -lt $total;$index++){
+  $n=$nodes[$index]
+  $fingerprint=Get-Fingerprint $n
+  $key=([string]$n.type+"|"+[string]$n.server+"|"+[string]$n.server_port+"|"+$fingerprint)
+  if($done.Contains($key)){
+    $skipped++
+    Write-Progress -Activity "Local network audit" -Status "Skipping already completed $($index+1)/$total" -PercentComplete ((($index+1)/$total)*100)
+    continue
+  }
+  $number=$index+1
+  $percent=[math]::Round(($number/$total)*100,1)
+  Write-Progress -Activity "Local network audit" -Status "Testing $number/$total : $($n.server):$($n.server_port)" -PercentComplete $percent
+  Write-Host "[$number/$total] Testing $($n.type) $($n.server):$($n.server_port)"
+  $tcp=$false
+  $xr=@{ok=$false;detail="Not attempted"}
+  $tcpDetail="connect timeout or failure"
+  try {
+    $tcp=Test-Tcp ([string]$n.server) ([int]$n.server_port)
+    if($tcp){$tcpDetail="connected"}
+  } catch {
+    $tcpDetail=$_.Exception.Message
+  }
+  try {
+    $xr=Test-XrayHttps $n $xray
+  } catch {
+    $xr=@{ok=$false;detail=$_.Exception.Message}
+  }
+  $row=[pscustomobject]@{
+    tested_at=(Get-Date).ToString("o")
+    tag=[string]$n.tag
+    type=[string]$n.type
+    server=[string]$n.server
+    port=[int]$n.server_port
+    config_sha256=$fingerprint
+    tcp_reachable=[bool]$tcp
+    tcp_detail=$tcpDetail
     xray_test_attempted=$true
     xray_https_pass=[bool]$xr.ok
     xray_https_detail=[string]$xr.detail
     xray_version=[string]$xrayVersion
   }
+  if(Test-Path -LiteralPath $path){
+    $row | Export-Csv -LiteralPath $path -NoTypeInformation -Encoding UTF8 -Append
+  } else {
+    $row | Export-Csv -LiteralPath $path -NoTypeInformation -Encoding UTF8
+  }
+  [void]$done.Add($key)
+  $completed++
+  if($tcp){$tcpPassed++}
+  if($xr.ok){$httpsPassed++}
+  Write-Host "[$number/$total] Saved | TCP=$tcp | Xray HTTPS=$($xr.ok) | $($xr.detail)"
 }
-if(-not(Test-Path $OutputDirectory)){New-Item -ItemType Directory -Path $OutputDirectory -Force|Out-Null}
-$path=Join-Path $OutputDirectory "local-network-audit.csv"
-$results|Export-Csv -LiteralPath $path -NoTypeInformation -Encoding UTF8
-Write-Host "Candidates: $($results.Count); TCP passed: $( @($results|Where-Object tcp_reachable).Count ); independent Xray HTTPS passed: $( @($results|Where-Object xray_https_pass).Count )"
+Write-Progress -Activity "Local network audit" -Completed
+$elapsed=(Get-Date)-$started
+$allRows=@(Import-Csv -LiteralPath $path)
+$allTcp=@($allRows|Where-Object{$_.tcp_reachable -eq "True"}).Count
+$allHttps=@($allRows|Where-Object{$_.xray_https_pass -eq "True"}).Count
+Write-Host ""
+Write-Host "===== Local network audit finished ====="
+Write-Host "Candidates this run: $total"
+Write-Host "Newly tested: $completed"
+Write-Host "Skipped from previous report: $skipped"
+Write-Host "Rows saved in report: $($allRows.Count)"
+Write-Host "TCP passed in report: $allTcp"
+Write-Host "Independent Xray HTTPS passed in report: $allHttps"
+Write-Host ("Elapsed: "+$elapsed.ToString())
 Write-Host "Report: $path"
-Write-Host "No source nodes or subscription files were modified. Xray HTTPS was attempted independently even when raw TCP failed."
+Write-Host "Each completed node is saved immediately. Re-running resumes from the existing report."
+Write-Host "No source nodes or subscription files were modified."
