@@ -175,6 +175,7 @@ def main():
         source = node.pop("_source", "unknown-source")
         quality = node.pop("_quality", "public feed; independently tested")
         node.pop("_test", None)
+        xray_test = node.pop("_xray_test", None)
         tag = clean_tag(f"{source}-{node.get('tag')}", f"node-{i}")
         base, suffix = tag, 2
         while tag in used_tags:
@@ -183,7 +184,7 @@ def main():
         node["tag"] = tag
         output_nodes.append(node)
         uri = xray_uri(node)
-        if uri:
+        if uri and xray_test and xray_test.get("result") == "pass":
             xray_uris.append(uri)
 
     tags = [n["tag"] for n in output_nodes]
@@ -201,12 +202,12 @@ def main():
     XRAY_OUT.write_text(base64.b64encode("\n".join(xray_uris).encode()).decode() + "\n", encoding="utf-8")
     report = {
         "updated_at_utc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
-        "method": "only nodes passing sing-box SOCKS5-to-HTTPS end-to-end tests are published",
+        "method": "sing-box HTTPS tests feed the sing-box JSON; v2rayN/Xray links are additionally restricted to nodes passing Xray Core HTTPS end-to-end tests",
         "sources": stats, "tested_candidates": test_report.get("candidate_count", 0), "passed_end_to_end": test_report.get("passed", 0), "published": len(tags),
         "xray_share_links": len(xray_uris),
         "xray_excluded": len(tags) - len(xray_uris),
         "source_priority": "sources.json order; first source has priority",
-        "client_validation": "GitHub runner success is not a guarantee of reachability from Guangzhou. Complete local v2rayN validation is required; Xray output excludes unsupported protocols/settings.",
+        "client_validation": "Both Core tests run from GitHub-hosted runner and do not guarantee reachability from Guangzhou or any specific ISP. Xray output contains only nodes passing Xray Core tests; local v2rayN validation remains necessary.",
         "test_report": "test-report.json"
     }
     (ROOT / "docs" / "status.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
