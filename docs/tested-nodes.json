@@ -12,7 +12,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:44Z"
+        "tested_at_utc": "2026-12-29T04:44:16Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -31,7 +31,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:46Z"
+        "tested_at_utc": "2026-12-29T04:44:18Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -50,7 +50,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:43Z"
+        "tested_at_utc": "2026-12-29T04:44:15Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -69,7 +69,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:44Z"
+        "tested_at_utc": "2026-12-29T04:44:16Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -88,7 +88,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:46Z"
+        "tested_at_utc": "2026-12-29T04:44:19Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -107,7 +107,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:47Z"
+        "tested_at_utc": "2026-12-29T04:44:19Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -126,7 +126,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:49Z"
+        "tested_at_utc": "2026-12-29T04:44:22Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -145,7 +145,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:51Z"
+        "tested_at_utc": "2026-12-29T04:44:23Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -164,7 +164,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:42Z"
+        "tested_at_utc": "2026-12-29T04:44:14Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -183,7 +183,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:42Z"
+        "tested_at_utc": "2026-12-29T04:44:14Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -202,7 +202,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:42Z"
+        "tested_at_utc": "2026-12-29T04:44:14Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -221,7 +221,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:42Z"
+        "tested_at_utc": "2026-12-29T04:44:14Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -240,7 +240,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:42Z"
+        "tested_at_utc": "2026-12-29T04:44:15Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -259,7 +259,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:44Z"
+        "tested_at_utc": "2026-12-29T04:44:16Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -278,7 +278,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:44Z"
+        "tested_at_utc": "2026-12-29T04:44:16Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -297,7 +297,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:45Z"
+        "tested_at_utc": "2026-12-29T04:44:17Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -316,7 +316,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:45Z"
+        "tested_at_utc": "2026-12-29T04:44:18Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -335,7 +335,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:45Z"
+        "tested_at_utc": "2026-12-29T04:44:18Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -354,7 +354,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:45Z"
+        "tested_at_utc": "2026-12-29T04:44:18Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -373,7 +373,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:47Z"
+        "tested_at_utc": "2026-12-29T04:44:20Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -392,7 +392,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:48Z"
+        "tested_at_utc": "2026-12-29T04:44:20Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -411,7 +411,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:48Z"
+        "tested_at_utc": "2026-12-29T04:44:20Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -430,7 +430,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:50Z"
+        "tested_at_utc": "2026-12-29T04:44:22Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -449,7 +449,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:52Z"
+        "tested_at_utc": "2026-12-29T04:44:24Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -468,7 +468,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:52Z"
+        "tested_at_utc": "2026-12-29T04:44:25Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -487,7 +487,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:42Z"
+        "tested_at_utc": "2026-12-29T04:44:14Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -520,11 +520,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:42Z"
+        "tested_at_utc": "2026-12-29T04:44:14Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:12.635995 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-udk9r76z/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-udk9r76z/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -553,11 +553,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:42Z"
+        "tested_at_utc": "2026-12-29T04:44:14Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:12.631785 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-uk5ekqmk/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-uk5ekqmk/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -577,11 +577,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:42Z"
+        "tested_at_utc": "2026-12-29T04:44:14Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:12.645332 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-w9pmnrmx/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-w9pmnrmx/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vmess > common/errors: The feature VMess outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -596,7 +596,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:42Z"
+        "tested_at_utc": "2026-12-29T04:44:14Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -615,7 +615,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:42Z"
+        "tested_at_utc": "2026-12-29T04:44:14Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -639,11 +639,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:43Z"
+        "tested_at_utc": "2026-12-29T04:44:15Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:12.678565 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-77ky194g/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-77ky194g/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vmess > common/errors: The feature VMess outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -658,7 +658,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:44Z"
+        "tested_at_utc": "2026-12-29T04:44:16Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -677,7 +677,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:44Z"
+        "tested_at_utc": "2026-12-29T04:44:16Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -696,7 +696,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:44Z"
+        "tested_at_utc": "2026-12-29T04:44:16Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -715,7 +715,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:44Z"
+        "tested_at_utc": "2026-12-29T04:44:16Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -734,7 +734,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:45Z"
+        "tested_at_utc": "2026-12-29T04:44:17Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -753,7 +753,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:45Z"
+        "tested_at_utc": "2026-12-29T04:44:17Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -777,11 +777,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:45Z"
+        "tested_at_utc": "2026-12-29T04:44:18Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:14.031357 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-p2or6hk_/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-p2or6hk_/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vmess > common/errors: The feature VMess outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -796,7 +796,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:45Z"
+        "tested_at_utc": "2026-12-29T04:44:17Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -815,7 +815,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:45Z"
+        "tested_at_utc": "2026-12-29T04:44:18Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -834,7 +834,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:46Z"
+        "tested_at_utc": "2026-12-29T04:44:18Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -858,11 +858,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:47Z"
+        "tested_at_utc": "2026-12-29T04:44:19Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:15.021104 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-qzchm4pd/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-qzchm4pd/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vmess > common/errors: The feature VMess outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -882,11 +882,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:46Z"
+        "tested_at_utc": "2026-12-29T04:44:19Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:15.034698 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-j0vborrq/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-j0vborrq/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vmess > common/errors: The feature VMess outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -901,7 +901,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:47Z"
+        "tested_at_utc": "2026-12-29T04:44:19Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -934,11 +934,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:47Z"
+        "tested_at_utc": "2026-12-29T04:44:19Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:15.337670 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-q9vi253z/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-q9vi253z/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -953,7 +953,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:48Z"
+        "tested_at_utc": "2026-12-29T04:44:20Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -981,11 +981,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:48Z"
+        "tested_at_utc": "2026-12-29T04:44:20Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:15.418232 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-h9r2ceha/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-h9r2ceha/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vmess > common/errors: The feature VMess outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -1000,7 +1000,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:48Z"
+        "tested_at_utc": "2026-12-29T04:44:20Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1019,7 +1019,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:48Z"
+        "tested_at_utc": "2026-12-29T04:44:20Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1043,11 +1043,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:48Z"
+        "tested_at_utc": "2026-12-29T04:44:20Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:16.339433 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-lfltlvo1/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-lfltlvo1/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vmess > common/errors: The feature VMess outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -1067,11 +1067,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:48Z"
+        "tested_at_utc": "2026-12-29T04:44:21Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:16.360848 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-oiibnmmb/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-oiibnmmb/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vmess > common/errors: The feature VMess outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -1091,11 +1091,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:49Z"
+        "tested_at_utc": "2026-12-29T04:44:21Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:16.368073 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-ulb0tdzh/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-ulb0tdzh/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vmess > common/errors: The feature VMess outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -1110,7 +1110,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:49Z"
+        "tested_at_utc": "2026-12-29T04:44:21Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1129,7 +1129,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:49Z"
+        "tested_at_utc": "2026-12-29T04:44:21Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1148,7 +1148,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:49Z"
+        "tested_at_utc": "2026-12-29T04:44:21Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1172,11 +1172,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:50Z"
+        "tested_at_utc": "2026-12-29T04:44:22Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:17.340547 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-n0xq0rkz/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-n0xq0rkz/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vmess > common/errors: The feature VMess outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -1196,11 +1196,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:50Z"
+        "tested_at_utc": "2026-12-29T04:44:22Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:17.360815 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-vx57xey2/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-vx57xey2/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vmess > common/errors: The feature VMess outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -1220,11 +1220,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:50Z"
+        "tested_at_utc": "2026-12-29T04:44:22Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:17.370781 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-jtbh5y4o/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-jtbh5y4o/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vmess > common/errors: The feature VMess outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -1239,7 +1239,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:50Z"
+        "tested_at_utc": "2026-12-29T04:44:22Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1258,7 +1258,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:50Z"
+        "tested_at_utc": "2026-12-29T04:44:22Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1282,11 +1282,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:51Z"
+        "tested_at_utc": "2026-12-29T04:44:23Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:17.795502 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-rk0pfbvz/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-rk0pfbvz/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vmess > common/errors: The feature VMess outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -1301,7 +1301,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:51Z"
+        "tested_at_utc": "2026-12-29T04:44:23Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1320,7 +1320,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:51Z"
+        "tested_at_utc": "2026-12-29T04:44:23Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1339,7 +1339,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:51Z"
+        "tested_at_utc": "2026-12-29T04:44:24Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1358,7 +1358,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:51Z"
+        "tested_at_utc": "2026-12-29T04:44:24Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1377,11 +1377,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:52Z"
+        "tested_at_utc": "2026-12-29T04:44:24Z"
       },
       "_xray_test": {
         "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:18.374034 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-5ag4gr1q/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-5ag4gr1q/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol shadowsocks > infra/conf: unknown cipher method: rc4-md5 "
+        "detail": "Xray exited: Xray 26.10.21 (Xray, Penetrates Everything.) 1b1647c (go1.27.3 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:44:51.047065 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-_ho_0_ks/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-_ho_0_ks/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol shadowsocks > infra/conf: unknown cipher method: rc4-md5 "
       }
     },
     {
@@ -1396,7 +1396,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:51Z"
+        "tested_at_utc": "2026-12-29T04:44:24Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1420,11 +1420,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:52Z"
+        "tested_at_utc": "2026-12-29T04:44:24Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:18.795266 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-99iabl15/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-99iabl15/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vmess > common/errors: The feature VMess outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -1439,7 +1439,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:52Z"
+        "tested_at_utc": "2026-12-29T04:44:24Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1458,7 +1458,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:52Z"
+        "tested_at_utc": "2026-12-29T04:44:25Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1477,7 +1477,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:44Z"
+        "tested_at_utc": "2026-12-29T04:44:16Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1496,7 +1496,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:49Z"
+        "tested_at_utc": "2026-12-29T04:44:21Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1515,7 +1515,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:50Z"
+        "tested_at_utc": "2026-12-29T04:44:22Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1534,7 +1534,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:42Z"
+        "tested_at_utc": "2026-12-29T04:44:14Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1553,7 +1553,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:43Z"
+        "tested_at_utc": "2026-12-29T04:44:15Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1577,11 +1577,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:43Z"
+        "tested_at_utc": "2026-12-29T04:44:15Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:20.173181 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-dvc7rzqw/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-dvc7rzqw/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vmess > common/errors: The feature VMess outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -1596,7 +1596,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:43Z"
+        "tested_at_utc": "2026-12-29T04:44:15Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1620,11 +1620,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:43Z"
+        "tested_at_utc": "2026-12-29T04:44:15Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:20.571245 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-g4zn9pw3/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-g4zn9pw3/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vmess > common/errors: The feature VMess outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -1639,7 +1639,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:44Z"
+        "tested_at_utc": "2026-12-29T04:44:16Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1663,11 +1663,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:44Z"
+        "tested_at_utc": "2026-12-29T04:44:16Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:20.896236 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-0od9yn3z/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-0od9yn3z/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vmess > common/errors: The feature VMess outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -1682,7 +1682,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:45Z"
+        "tested_at_utc": "2026-12-29T04:44:17Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1701,7 +1701,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:47Z"
+        "tested_at_utc": "2026-12-29T04:44:19Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1720,7 +1720,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:49Z"
+        "tested_at_utc": "2026-12-29T04:44:21Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1739,7 +1739,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:49Z"
+        "tested_at_utc": "2026-12-29T04:44:21Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1758,7 +1758,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:49Z"
+        "tested_at_utc": "2026-12-29T04:44:21Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1777,7 +1777,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:49Z"
+        "tested_at_utc": "2026-12-29T04:44:21Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1796,7 +1796,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:50Z"
+        "tested_at_utc": "2026-12-29T04:44:22Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1815,7 +1815,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:51Z"
+        "tested_at_utc": "2026-12-29T04:44:23Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1834,7 +1834,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:51Z"
+        "tested_at_utc": "2026-12-29T04:44:23Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1853,7 +1853,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:52Z"
+        "tested_at_utc": "2026-12-29T04:44:24Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1872,7 +1872,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:43Z"
+        "tested_at_utc": "2026-12-29T04:44:15Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1891,7 +1891,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:45Z"
+        "tested_at_utc": "2026-12-29T04:44:17Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1910,11 +1910,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:45Z"
+        "tested_at_utc": "2026-12-29T04:44:18Z"
       },
       "_xray_test": {
         "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:22.904800 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-uar5j8oy/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-uar5j8oy/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol shadowsocks > infra/conf: unknown cipher method: rc4-md5 "
+        "detail": "Xray exited: Xray 26.10.21 (Xray, Penetrates Everything.) 1b1647c (go1.27.3 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:44:55.406555 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-mmvlfwse/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-mmvlfwse/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol shadowsocks > infra/conf: unknown cipher method: rc4-md5 "
       }
     },
     {
@@ -1929,7 +1929,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:46Z"
+        "tested_at_utc": "2026-12-29T04:44:19Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1948,7 +1948,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:48Z"
+        "tested_at_utc": "2026-12-29T04:44:20Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1967,7 +1967,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:51Z"
+        "tested_at_utc": "2026-12-29T04:44:23Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -1986,7 +1986,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:51Z"
+        "tested_at_utc": "2026-12-29T04:44:23Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2005,7 +2005,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:43Z"
+        "tested_at_utc": "2026-12-29T04:44:15Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2024,7 +2024,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:44Z"
+        "tested_at_utc": "2026-12-29T04:44:16Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2043,7 +2043,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:46Z"
+        "tested_at_utc": "2026-12-29T04:44:19Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2062,7 +2062,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:46Z"
+        "tested_at_utc": "2026-12-29T04:44:19Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2081,7 +2081,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:48Z"
+        "tested_at_utc": "2026-12-29T04:44:20Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2100,7 +2100,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:48Z"
+        "tested_at_utc": "2026-12-29T04:44:20Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2119,7 +2119,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:49Z"
+        "tested_at_utc": "2026-12-29T04:44:21Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2138,7 +2138,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:42Z"
+        "tested_at_utc": "2026-12-29T04:44:14Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2157,7 +2157,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:42Z"
+        "tested_at_utc": "2026-12-29T04:44:14Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2176,7 +2176,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:42Z"
+        "tested_at_utc": "2026-12-29T04:44:14Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2195,7 +2195,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:42Z"
+        "tested_at_utc": "2026-12-29T04:44:15Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2214,11 +2214,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:43Z"
+        "tested_at_utc": "2026-12-29T04:44:15Z"
       },
       "_xray_test": {
         "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:25.746009 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-t94iawjf/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-t94iawjf/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol shadowsocks > infra/conf: unknown cipher method: aes-128-cfb "
+        "detail": "Xray exited: Xray 26.10.21 (Xray, Penetrates Everything.) 1b1647c (go1.27.3 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:44:58.111899 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-iw2h03lj/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-iw2h03lj/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol shadowsocks > infra/conf: unknown cipher method: aes-128-cfb "
       }
     },
     {
@@ -2233,7 +2233,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:43Z"
+        "tested_at_utc": "2026-12-29T04:44:15Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2252,7 +2252,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:43Z"
+        "tested_at_utc": "2026-12-29T04:44:15Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2271,7 +2271,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:43Z"
+        "tested_at_utc": "2026-12-29T04:44:15Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2290,7 +2290,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:44Z"
+        "tested_at_utc": "2026-12-29T04:44:16Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2309,7 +2309,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:44Z"
+        "tested_at_utc": "2026-12-29T04:44:16Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2333,11 +2333,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:44Z"
+        "tested_at_utc": "2026-12-29T04:44:16Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:26.711203 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-3tkf0597/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-3tkf0597/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vmess > common/errors: The feature VMess outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -2357,11 +2357,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:45Z"
+        "tested_at_utc": "2026-12-29T04:44:17Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:26.747911 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-qyworkau/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-qyworkau/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vmess > common/errors: The feature VMess outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -2376,7 +2376,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:45Z"
+        "tested_at_utc": "2026-12-29T04:44:17Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2400,11 +2400,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:46Z"
+        "tested_at_utc": "2026-12-29T04:44:18Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:27.121017 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-t8_8eei1/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-t8_8eei1/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vmess > common/errors: The feature VMess outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -2419,7 +2419,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:46Z"
+        "tested_at_utc": "2026-12-29T04:44:19Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2443,11 +2443,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:47Z"
+        "tested_at_utc": "2026-12-29T04:44:19Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:27.713138 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-1oly34vd/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-1oly34vd/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vmess > common/errors: The feature VMess outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -2462,7 +2462,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:46Z"
+        "tested_at_utc": "2026-12-29T04:44:19Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2486,11 +2486,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:47Z"
+        "tested_at_utc": "2026-12-29T04:44:19Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:27.789823 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-gwqjbahf/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-gwqjbahf/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vmess > common/errors: The feature VMess outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -2505,7 +2505,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:47Z"
+        "tested_at_utc": "2026-12-29T04:44:19Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2524,7 +2524,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:48Z"
+        "tested_at_utc": "2026-12-29T04:44:20Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2543,7 +2543,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:48Z"
+        "tested_at_utc": "2026-12-29T04:44:20Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2564,7 +2564,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:48Z"
+        "tested_at_utc": "2026-12-29T04:44:20Z"
       }
     },
     {
@@ -2579,7 +2579,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:48Z"
+        "tested_at_utc": "2026-12-29T04:44:21Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2598,7 +2598,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:49Z"
+        "tested_at_utc": "2026-12-29T04:44:21Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2620,7 +2620,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:49Z"
+        "tested_at_utc": "2026-12-29T04:44:22Z"
       }
     },
     {
@@ -2635,7 +2635,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:50Z"
+        "tested_at_utc": "2026-12-29T04:44:22Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2654,7 +2654,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:50Z"
+        "tested_at_utc": "2026-12-29T04:44:22Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2673,7 +2673,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:50Z"
+        "tested_at_utc": "2026-12-29T04:44:22Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2692,11 +2692,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:50Z"
+        "tested_at_utc": "2026-12-29T04:44:22Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray HTTPS proxy request failed"
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -2711,7 +2711,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:50Z"
+        "tested_at_utc": "2026-12-29T04:44:23Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2730,7 +2730,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:50Z"
+        "tested_at_utc": "2026-12-29T04:44:23Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2749,7 +2749,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:51Z"
+        "tested_at_utc": "2026-12-29T04:44:23Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2773,11 +2773,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:51Z"
+        "tested_at_utc": "2026-12-29T04:44:23Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:30.116935 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-rkvvo35h/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-rkvvo35h/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vmess > common/errors: The feature VMess outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -2797,11 +2797,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:52Z"
+        "tested_at_utc": "2026-12-29T04:44:24Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:30.183840 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-ij8iqcd3/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-ij8iqcd3/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vmess > common/errors: The feature VMess outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -2816,7 +2816,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:52Z"
+        "tested_at_utc": "2026-12-29T04:44:24Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2835,11 +2835,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:52Z"
+        "tested_at_utc": "2026-12-29T04:44:25Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray HTTPS proxy request failed"
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -2854,11 +2854,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:43Z"
+        "tested_at_utc": "2026-12-29T04:44:15Z"
       },
       "_xray_test": {
         "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:30.844155 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-megc9lqf/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-megc9lqf/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol shadowsocks > infra/conf: unknown cipher method: aes-256-cfb "
+        "detail": "Xray exited: Xray 26.10.21 (Xray, Penetrates Everything.) 1b1647c (go1.27.3 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:45:03.772896 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-z17rawtz/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-z17rawtz/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol shadowsocks > infra/conf: unknown cipher method: aes-256-cfb "
       }
     },
     {
@@ -2873,7 +2873,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:43Z"
+        "tested_at_utc": "2026-12-29T04:44:15Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2892,7 +2892,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:44Z"
+        "tested_at_utc": "2026-12-29T04:44:16Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2911,7 +2911,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:45Z"
+        "tested_at_utc": "2026-12-29T04:44:17Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2930,7 +2930,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:49Z"
+        "tested_at_utc": "2026-12-29T04:44:21Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -2953,7 +2953,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:54Z"
+        "tested_at_utc": "2026-12-29T04:44:26Z"
       }
     },
     {
@@ -2972,7 +2972,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:53Z"
+        "tested_at_utc": "2026-12-29T04:44:25Z"
       }
     },
     {
@@ -2991,7 +2991,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:53Z"
+        "tested_at_utc": "2026-12-29T04:44:25Z"
       }
     },
     {
@@ -3010,7 +3010,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:56Z"
+        "tested_at_utc": "2026-12-29T04:44:27Z"
       }
     },
     {
@@ -3029,7 +3029,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:54Z"
+        "tested_at_utc": "2026-12-29T04:44:27Z"
       }
     },
     {
@@ -3048,7 +3048,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:55Z"
+        "tested_at_utc": "2026-12-29T04:44:27Z"
       }
     },
     {
@@ -3067,7 +3067,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:54Z"
+        "tested_at_utc": "2026-12-29T04:44:27Z"
       }
     },
     {
@@ -3086,7 +3086,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:54Z"
+        "tested_at_utc": "2026-12-29T04:44:26Z"
       }
     },
     {
@@ -3105,7 +3105,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:53Z"
+        "tested_at_utc": "2026-12-29T04:44:25Z"
       }
     },
     {
@@ -3124,7 +3124,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:53Z"
+        "tested_at_utc": "2026-12-29T04:44:25Z"
       }
     },
     {
@@ -3143,7 +3143,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:55Z"
+        "tested_at_utc": "2026-12-29T04:44:27Z"
       }
     },
     {
@@ -3162,7 +3162,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:53Z"
+        "tested_at_utc": "2026-12-29T04:44:25Z"
       }
     },
     {
@@ -3181,7 +3181,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:53Z"
+        "tested_at_utc": "2026-12-29T04:44:26Z"
       }
     },
     {
@@ -3200,7 +3200,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:53Z"
+        "tested_at_utc": "2026-12-29T04:44:25Z"
       }
     },
     {
@@ -3219,7 +3219,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:54Z"
+        "tested_at_utc": "2026-12-29T04:44:26Z"
       }
     },
     {
@@ -3238,7 +3238,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:54Z"
+        "tested_at_utc": "2026-12-29T04:44:26Z"
       }
     },
     {
@@ -3257,7 +3257,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:54Z"
+        "tested_at_utc": "2026-12-29T04:44:26Z"
       }
     },
     {
@@ -3276,7 +3276,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:54Z"
+        "tested_at_utc": "2026-12-29T04:44:26Z"
       }
     },
     {
@@ -3295,7 +3295,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:53Z"
+        "tested_at_utc": "2026-12-29T04:44:25Z"
       }
     },
     {
@@ -3314,7 +3314,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:53Z"
+        "tested_at_utc": "2026-12-29T04:44:26Z"
       }
     },
     {
@@ -3333,7 +3333,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:54Z"
+        "tested_at_utc": "2026-12-29T04:44:26Z"
       }
     },
     {
@@ -3352,7 +3352,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:54Z"
+        "tested_at_utc": "2026-12-29T04:44:26Z"
       }
     },
     {
@@ -3371,7 +3371,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:55Z"
+        "tested_at_utc": "2026-12-29T04:44:27Z"
       }
     },
     {
@@ -3390,7 +3390,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:53Z"
+        "tested_at_utc": "2026-12-29T04:44:25Z"
       }
     },
     {
@@ -3409,7 +3409,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:53Z"
+        "tested_at_utc": "2026-12-29T04:44:25Z"
       }
     },
     {
@@ -3424,11 +3424,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:55Z"
+        "tested_at_utc": "2026-12-29T04:44:28Z"
       },
       "_xray_test": {
         "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:31.570358 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-4vv07yoq/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-4vv07yoq/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol shadowsocks > infra/conf: unknown cipher method: rc4-md5 "
+        "detail": "Xray exited: Xray 26.10.21 (Xray, Penetrates Everything.) 1b1647c (go1.27.3 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:45:04.915157 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-2a_ak9l6/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-2a_ak9l6/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol shadowsocks > infra/conf: unknown cipher method: rc4-md5 "
       }
     },
     {
@@ -3443,7 +3443,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:57Z"
+        "tested_at_utc": "2026-12-29T04:44:29Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -3462,7 +3462,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:55Z"
+        "tested_at_utc": "2026-12-29T04:44:27Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -3481,7 +3481,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:59Z"
+        "tested_at_utc": "2026-12-29T04:44:31Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -3500,7 +3500,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:56Z"
+        "tested_at_utc": "2026-12-29T04:44:28Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -3519,7 +3519,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:58Z"
+        "tested_at_utc": "2026-12-29T04:44:30Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -3538,7 +3538,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:58Z"
+        "tested_at_utc": "2026-12-29T04:44:30Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -3557,7 +3557,26 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:56Z"
+        "tested_at_utc": "2026-12-29T04:44:28Z"
+      },
+      "_xray_test": {
+        "result": "pass",
+        "detail": "HTTP 204"
+      }
+    },
+    {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "199.189.85.72",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "tag": "shadowsocks-2175252805",
+      "_source": "Au1rxx - curated alive nodes",
+      "_quality": "upstream curated/verified feed; regional results may differ",
+      "_test": {
+        "result": "pass",
+        "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
+        "tested_at_utc": "2026-12-29T04:44:29Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -3576,7 +3595,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:55Z"
+        "tested_at_utc": "2026-12-29T04:44:27Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -3595,7 +3614,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:59Z"
+        "tested_at_utc": "2026-12-29T04:44:31Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -3614,7 +3633,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:59Z"
+        "tested_at_utc": "2026-12-29T04:44:31Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -3633,7 +3652,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:58Z"
+        "tested_at_utc": "2026-12-29T04:44:30Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -3652,7 +3671,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:55Z"
+        "tested_at_utc": "2026-12-29T04:44:27Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -3671,7 +3690,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:56Z"
+        "tested_at_utc": "2026-12-29T04:44:28Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -3690,7 +3709,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:58Z"
+        "tested_at_utc": "2026-12-29T04:44:31Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -3709,7 +3728,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:58Z"
+        "tested_at_utc": "2026-12-29T04:44:30Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -3728,7 +3747,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:58Z"
+        "tested_at_utc": "2026-12-29T04:44:30Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -3747,7 +3766,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:57Z"
+        "tested_at_utc": "2026-12-29T04:44:29Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -3766,7 +3785,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:57Z"
+        "tested_at_utc": "2026-12-29T04:44:29Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -3785,7 +3804,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:59Z"
+        "tested_at_utc": "2026-12-29T04:44:31Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -3804,7 +3823,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:58Z"
+        "tested_at_utc": "2026-12-29T04:44:31Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -3823,7 +3842,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:56Z"
+        "tested_at_utc": "2026-12-29T04:44:28Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -3842,7 +3861,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:57Z"
+        "tested_at_utc": "2026-12-29T04:44:29Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -3861,7 +3880,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:57Z"
+        "tested_at_utc": "2026-12-29T04:44:31Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -3880,7 +3899,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:59Z"
+        "tested_at_utc": "2026-12-29T04:44:31Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -3899,7 +3918,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:56Z"
+        "tested_at_utc": "2026-12-29T04:44:28Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -3918,7 +3937,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:59Z"
+        "tested_at_utc": "2026-12-29T04:44:32Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -3937,7 +3956,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:55Z"
+        "tested_at_utc": "2026-12-29T04:44:27Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -3956,7 +3975,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:58Z"
+        "tested_at_utc": "2026-12-29T04:44:30Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -3975,7 +3994,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:58Z"
+        "tested_at_utc": "2026-12-29T04:44:30Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -3994,7 +4013,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:59Z"
+        "tested_at_utc": "2026-12-29T04:44:31Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -4013,7 +4032,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:58Z"
+        "tested_at_utc": "2026-12-29T04:44:30Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -4032,7 +4051,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:56Z"
+        "tested_at_utc": "2026-12-29T04:44:28Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -4051,7 +4070,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:57Z"
+        "tested_at_utc": "2026-12-29T04:44:29Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -4070,7 +4089,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:55Z"
+        "tested_at_utc": "2026-12-29T04:44:27Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -4089,7 +4108,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:58Z"
+        "tested_at_utc": "2026-12-29T04:44:30Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -4108,7 +4127,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:58Z"
+        "tested_at_utc": "2026-12-29T04:44:30Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -4127,7 +4146,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:57Z"
+        "tested_at_utc": "2026-12-29T04:44:29Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -4146,7 +4165,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:56Z"
+        "tested_at_utc": "2026-12-29T04:44:28Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -4165,7 +4184,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:57Z"
+        "tested_at_utc": "2026-12-29T04:44:29Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -4184,7 +4203,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:57Z"
+        "tested_at_utc": "2026-12-29T04:44:29Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -4203,7 +4222,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:57Z"
+        "tested_at_utc": "2026-12-29T04:44:29Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -4222,7 +4241,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:58Z"
+        "tested_at_utc": "2026-12-29T04:44:30Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -4241,7 +4260,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:55Z"
+        "tested_at_utc": "2026-12-29T04:44:27Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -4260,7 +4279,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:55Z"
+        "tested_at_utc": "2026-12-29T04:44:27Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -4279,7 +4298,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:56Z"
+        "tested_at_utc": "2026-12-29T04:44:28Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -4298,7 +4317,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:58Z"
+        "tested_at_utc": "2026-12-29T04:44:30Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -4317,7 +4336,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:56Z"
+        "tested_at_utc": "2026-12-29T04:44:28Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -4336,7 +4355,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:56Z"
+        "tested_at_utc": "2026-12-29T04:44:28Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -4355,7 +4374,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:58Z"
+        "tested_at_utc": "2026-12-29T04:44:30Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -4374,7 +4393,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:59Z"
+        "tested_at_utc": "2026-12-29T04:44:31Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -4393,7 +4412,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:57Z"
+        "tested_at_utc": "2026-12-29T04:44:29Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -4412,7 +4431,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:59Z"
+        "tested_at_utc": "2026-12-29T04:44:31Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -4431,7 +4450,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:56Z"
+        "tested_at_utc": "2026-12-29T04:44:28Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -4450,7 +4469,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:57Z"
+        "tested_at_utc": "2026-12-29T04:44:29Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -4469,7 +4488,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:57Z"
+        "tested_at_utc": "2026-12-29T04:44:29Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -4488,7 +4507,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:56Z"
+        "tested_at_utc": "2026-12-29T04:44:29Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -4507,7 +4526,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:58Z"
+        "tested_at_utc": "2026-12-29T04:44:31Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -4526,7 +4545,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:56Z"
+        "tested_at_utc": "2026-12-29T04:44:28Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -4545,7 +4564,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:56Z"
+        "tested_at_utc": "2026-12-29T04:44:28Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -4564,7 +4583,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:56Z"
+        "tested_at_utc": "2026-12-29T04:44:28Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -4583,7 +4602,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:40:59Z"
+        "tested_at_utc": "2026-12-29T04:44:32Z"
       },
       "_xray_test": {
         "result": "pass",
@@ -4606,11 +4625,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:00Z"
+        "tested_at_utc": "2026-12-29T04:44:32Z"
       },
       "_xray_test": {
         "result": "fail",
-        "detail": "Xray exited: .22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:43.570154 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-wwra3xeh/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-wwra3xeh/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build stream settings for outbound detour > infra/conf: Failed to build TLS config. > common/errors: The feature \"allowInsecure\" has been removed and migrated to \"pinnedPeerCertSha256\"(pcs) and \"verifyPeerCertByName\"(vcn). Please update your config(s) according to release note and documentation. "
+        "detail": "Xray exited: .21 (Xray, Penetrates Everything.) 1b1647c (go1.27.3 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:45:16.128777 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-ypo5pxem/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-ypo5pxem/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build stream settings for outbound detour > infra/conf: Failed to build TLS config. > common/errors: The feature \"allowInsecure\" has been removed and migrated to \"pinnedPeerCertSha256\"(pcs) and \"verifyPeerCertByName\"(vcn). Please update your config(s) according to release note and documentation. "
       }
     },
     {
@@ -4634,7 +4653,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:00Z"
+        "tested_at_utc": "2026-12-29T04:44:32Z"
       }
     },
     {
@@ -4658,7 +4677,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:00Z"
+        "tested_at_utc": "2026-12-29T04:44:32Z"
       }
     },
     {
@@ -4682,7 +4701,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:00Z"
+        "tested_at_utc": "2026-12-29T04:44:32Z"
       }
     },
     {
@@ -4706,7 +4725,7 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:01Z"
+        "tested_at_utc": "2026-12-29T04:44:32Z"
       }
     },
     {
@@ -4735,11 +4754,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:01Z"
+        "tested_at_utc": "2026-12-29T04:44:33Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:43.682018 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-6kh96mb_/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-6kh96mb_/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -4768,11 +4787,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:06Z"
+        "tested_at_utc": "2026-12-29T04:44:38Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:43.853390 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-tz7xvu9n/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-tz7xvu9n/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -4801,11 +4820,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:05Z"
+        "tested_at_utc": "2026-12-29T04:44:36Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. Failed to start: main: failed to load config files: [/tmp/xray-check-8lh9l5wg/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -4834,11 +4853,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:05Z"
+        "tested_at_utc": "2026-12-29T04:44:37Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:44.010631 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-jlgrgoro/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-jlgrgoro/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -4867,11 +4886,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:04Z"
+        "tested_at_utc": "2026-12-29T04:44:36Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:44.467874 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-3dbhoqxg/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-3dbhoqxg/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -4900,11 +4919,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:00Z"
+        "tested_at_utc": "2026-12-29T04:44:33Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:44.494855 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-79b6bows/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-79b6bows/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -4933,11 +4952,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:02Z"
+        "tested_at_utc": "2026-12-29T04:44:34Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:44.571409 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-nov_vw4q/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-nov_vw4q/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -4966,11 +4985,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:00Z"
+        "tested_at_utc": "2026-12-29T04:44:33Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:44.683865 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-cgg42z8e/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-cgg42z8e/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -4999,11 +5018,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:06Z"
+        "tested_at_utc": "2026-12-29T04:44:38Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:44.854987 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-pniy4tap/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-pniy4tap/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -5032,11 +5051,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:00Z"
+        "tested_at_utc": "2026-12-29T04:44:32Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:44.955009 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-xu0hqjo7/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-xu0hqjo7/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -5065,11 +5084,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:05Z"
+        "tested_at_utc": "2026-12-29T04:44:36Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:45.012190 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-qm568j31/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-qm568j31/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -5098,11 +5117,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:04Z"
+        "tested_at_utc": "2026-12-29T04:44:35Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:45.165486 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-umhqe5lq/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-umhqe5lq/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -5121,11 +5140,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:02Z"
+        "tested_at_utc": "2026-12-29T04:44:34Z"
       },
       "_xray_test": {
         "result": "fail",
-        "detail": "Xray exited: .22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:45.469156 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-3x1sj6d0/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-3x1sj6d0/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build stream settings for outbound detour > infra/conf: Failed to build TLS config. > common/errors: The feature \"allowInsecure\" has been removed and migrated to \"pinnedPeerCertSha256\"(pcs) and \"verifyPeerCertByName\"(vcn). Please update your config(s) according to release note and documentation. "
+        "detail": "Xray exited: .21 (Xray, Penetrates Everything.) 1b1647c (go1.27.3 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:45:18.699293 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-tnnrc9ej/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-tnnrc9ej/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build stream settings for outbound detour > infra/conf: Failed to build TLS config. > common/errors: The feature \"allowInsecure\" has been removed and migrated to \"pinnedPeerCertSha256\"(pcs) and \"verifyPeerCertByName\"(vcn). Please update your config(s) according to release note and documentation. "
       }
     },
     {
@@ -5154,11 +5173,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:03Z"
+        "tested_at_utc": "2026-12-29T04:44:35Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:45.495963 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-t2ljdgh7/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-t2ljdgh7/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -5187,11 +5206,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:07Z"
+        "tested_at_utc": "2026-12-29T04:44:38Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:45.572840 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-8op3w5ee/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-8op3w5ee/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -5210,11 +5229,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:02Z"
+        "tested_at_utc": "2026-12-29T04:44:33Z"
       },
       "_xray_test": {
         "result": "fail",
-        "detail": "Xray exited: .22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:45.684984 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-q4iq8paz/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-q4iq8paz/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build stream settings for outbound detour > infra/conf: Failed to build TLS config. > common/errors: The feature \"allowInsecure\" has been removed and migrated to \"pinnedPeerCertSha256\"(pcs) and \"verifyPeerCertByName\"(vcn). Please update your config(s) according to release note and documentation. "
+        "detail": "Xray exited: .21 (Xray, Penetrates Everything.) 1b1647c (go1.27.3 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:45:19.288113 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-1c10ps_x/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-1c10ps_x/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build stream settings for outbound detour > infra/conf: Failed to build TLS config. > common/errors: The feature \"allowInsecure\" has been removed and migrated to \"pinnedPeerCertSha256\"(pcs) and \"verifyPeerCertByName\"(vcn). Please update your config(s) according to release note and documentation. "
       }
     },
     {
@@ -5243,11 +5262,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:02Z"
+        "tested_at_utc": "2026-12-29T04:44:34Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:45.856978 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-dhp9cw9h/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-dhp9cw9h/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -5276,11 +5295,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:04Z"
+        "tested_at_utc": "2026-12-29T04:44:36Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:45.956463 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-ddouwczc/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-ddouwczc/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -5309,11 +5328,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:01Z"
+        "tested_at_utc": "2026-12-29T04:44:33Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:46.013528 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-v9qcj4xn/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-v9qcj4xn/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -5342,11 +5361,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:04Z"
+        "tested_at_utc": "2026-12-29T04:44:35Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:46.167040 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-q_io3l7a/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-q_io3l7a/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -5375,11 +5394,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:02Z"
+        "tested_at_utc": "2026-12-29T04:44:34Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:46.470902 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-o7yzak_i/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-o7yzak_i/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -5408,11 +5427,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:01Z"
+        "tested_at_utc": "2026-12-29T04:44:33Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:46.497863 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-c91p3u2z/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-c91p3u2z/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -5441,11 +5460,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:00Z"
+        "tested_at_utc": "2026-12-29T04:44:33Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:46.574189 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-23e5covu/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-23e5covu/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -5474,11 +5493,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:00Z"
+        "tested_at_utc": "2026-12-29T04:44:32Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:46.686944 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-59_swmmb/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-59_swmmb/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -5507,11 +5526,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:05Z"
+        "tested_at_utc": "2026-12-29T04:44:37Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:46.858257 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-3q5mynbh/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-3q5mynbh/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -5540,11 +5559,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:05Z"
+        "tested_at_utc": "2026-12-29T04:44:37Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:46.958143 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-qzyuqqmg/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-qzyuqqmg/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -5573,11 +5592,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:04Z"
+        "tested_at_utc": "2026-12-29T04:44:36Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:47.014868 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-i2hhcahi/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-i2hhcahi/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -5606,11 +5625,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:05Z"
+        "tested_at_utc": "2026-12-29T04:44:37Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:47.169058 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-dzoailds/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-dzoailds/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -5639,11 +5658,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:04Z"
+        "tested_at_utc": "2026-12-29T04:44:33Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:47.472358 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-k5k31egr/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-k5k31egr/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -5672,11 +5691,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:05Z"
+        "tested_at_utc": "2026-12-29T04:44:37Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:47.499239 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-wv81od1n/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-wv81od1n/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -5705,11 +5724,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:03Z"
+        "tested_at_utc": "2026-12-29T04:44:36Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:47.575854 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-3nl_ji4k/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-3nl_ji4k/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -5738,11 +5757,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:02Z"
+        "tested_at_utc": "2026-12-29T04:44:34Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:47.688213 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-mg49nxke/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-mg49nxke/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -5771,11 +5790,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:04Z"
+        "tested_at_utc": "2026-12-29T04:44:35Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:47.860755 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-bgpxhtvc/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-bgpxhtvc/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -5804,11 +5823,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:05Z"
+        "tested_at_utc": "2026-12-29T04:44:37Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:47.959945 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-suv_webs/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-suv_webs/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -5837,11 +5856,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:05Z"
+        "tested_at_utc": "2026-12-29T04:44:37Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:48.016108 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-tlp2rmt0/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-tlp2rmt0/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -5870,11 +5889,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:03Z"
+        "tested_at_utc": "2026-12-29T04:44:35Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:48.170091 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-9pkez3gq/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-9pkez3gq/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -5903,11 +5922,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:04Z"
+        "tested_at_utc": "2026-12-29T04:44:35Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:48.474441 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-oke_r2fs/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-oke_r2fs/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -5936,11 +5955,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:06Z"
+        "tested_at_utc": "2026-12-29T04:44:38Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:48.500448 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-65gc3yru/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-65gc3yru/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -5969,11 +5988,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:02Z"
+        "tested_at_utc": "2026-12-29T04:44:34Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:48.577114 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-eupmmm3h/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-eupmmm3h/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -6002,11 +6021,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:04Z"
+        "tested_at_utc": "2026-12-29T04:44:36Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:48.689788 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-u5gw3t5q/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-u5gw3t5q/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -6035,11 +6054,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:02Z"
+        "tested_at_utc": "2026-12-29T04:44:34Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:48.861550 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-z176y6qy/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-z176y6qy/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -6068,11 +6087,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:06Z"
+        "tested_at_utc": "2026-12-29T04:44:38Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:48.961045 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-jend2zfg/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-jend2zfg/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -6101,11 +6120,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:05Z"
+        "tested_at_utc": "2026-12-29T04:44:37Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:49.017855 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-37mgpkx3/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-37mgpkx3/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -6134,11 +6153,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:06Z"
+        "tested_at_utc": "2026-12-29T04:44:37Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:49.171812 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-i_awo5wh/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-i_awo5wh/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -6170,11 +6189,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:04Z"
+        "tested_at_utc": "2026-12-29T04:44:36Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:49.475517 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-of81nk6t/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-of81nk6t/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -6203,11 +6222,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:07Z"
+        "tested_at_utc": "2026-12-29T04:44:38Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:49.502294 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-rqid9y10/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-rqid9y10/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -6236,11 +6255,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:01Z"
+        "tested_at_utc": "2026-12-29T04:44:33Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:49.578935 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-w5b1djc9/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-w5b1djc9/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -6269,11 +6288,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:05Z"
+        "tested_at_utc": "2026-12-29T04:44:37Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:49.690795 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-j4nuo1i7/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-j4nuo1i7/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -6302,11 +6321,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:03Z"
+        "tested_at_utc": "2026-12-29T04:44:39Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:49.862509 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-9crr39f3/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-9crr39f3/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -6335,11 +6354,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:05Z"
+        "tested_at_utc": "2026-12-29T04:44:36Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:49.962584 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-fjm7ar5i/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-fjm7ar5i/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -6368,11 +6387,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:02Z"
+        "tested_at_utc": "2026-12-29T04:44:33Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:50.019184 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-ux2gbp3z/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-ux2gbp3z/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -6404,11 +6423,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:06Z"
+        "tested_at_utc": "2026-12-29T04:44:37Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:50.173058 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-gj_ccevw/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-gj_ccevw/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     },
     {
@@ -6437,11 +6456,11 @@
       "_test": {
         "result": "pass",
         "detail": "HTTP 204 via https://www.gstatic.com/generate_204",
-        "tested_at_utc": "2026-12-29T04:41:02Z"
+        "tested_at_utc": "2026-12-29T04:44:34Z"
       },
       "_xray_test": {
-        "result": "fail",
-        "detail": "Xray exited: Xray 26.12.22 (Xray, Penetrates Everything.) cb0b20e (go1.27.5 linux/amd64) A unified platform for anti-censorship. 2026/12/29 04:41:50.476629 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-_g8rn5l8/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-_g8rn5l8/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol vless > common/errors: The feature VLESS outbound \"settings.vnext\" has been removed and migrated to flat \"settings\" (\"address\", \"port\", ... directly in \"settings\"). Please update your config(s) according to release note and documentation. "
+        "result": "pass",
+        "detail": "HTTP 204"
       }
     }
   ]
