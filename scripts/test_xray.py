@@ -123,13 +123,13 @@ def test_one(node, xray):
         cfg.write_text(json.dumps(config, ensure_ascii=False), encoding="utf-8")
         try:
             proc = subprocess.Popen([xray, "run", "-c", str(cfg)],
-                                    stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True)
+                                    stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
         except Exception as exc:
             return False, "start error: " + str(exc)[:160]
         try:
             time.sleep(STARTUP_WAIT)
             if proc.poll() is not None:
-                err = (proc.stderr.read() if proc.stderr else "")[-400:]
+                err = (proc.stdout.read() if proc.stdout else "")[-700:]
                 return False, "Xray exited: " + err.replace("\n", " ")
             for url in TEST_URLS:
                 try:
