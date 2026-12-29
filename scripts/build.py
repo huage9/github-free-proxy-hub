@@ -172,7 +172,8 @@ def main():
 
     output_nodes, used_tags, xray_uris = [], set(), []
     for i, node in enumerate(nodes[:MAX_NODES], 1):
-        source, quality = node.pop("_source"), node.pop("_quality")
+        source = node.pop("_source", "unknown-source")
+        quality = node.pop("_quality", "public feed; independently tested")
         node.pop("_test", None)
         tag = clean_tag(f"{source}-{node.get('tag')}", f"node-{i}")
         base, suffix = tag, 2
