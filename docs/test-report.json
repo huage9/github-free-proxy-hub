@@ -1,28 +1,28 @@
 {
-  "updated_at_utc": "2026-12-31T00:04:43Z",
+  "updated_at_utc": "2026-12-31T06:19:01Z",
   "method": "sing-box process + SOCKS5 + HTTPS GET through each proxy; TCP-only checks are not accepted",
   "candidate_count": 300,
-  "passed": 290,
-  "failed": 10,
+  "passed": 289,
+  "failed": 11,
   "concurrency": 16,
   "sources": [
     {
       "source": "Free Nodes Radar - recommended tested nodes",
       "candidates_selected": 150,
-      "duplicates": 5,
+      "duplicates": 6,
       "invalid": 23,
       "fetch": "ok"
     },
     {
       "source": "Au1rxx - curated alive nodes",
       "candidates_selected": 150,
-      "duplicates": 521,
+      "duplicates": 522,
       "invalid": 3,
       "fetch": "ok"
     }
   ],
   "failure_categories": {
-    "proxy HTTPS request failed": 10
+    "proxy HTTPS request failed": 11
   },
   "test_urls": [
     "https://www.gstatic.com/generate_204",
@@ -30,50 +30,55 @@
   ],
   "regional_note": "GitHub-hosted runner tests only establish reachability from GitHub's network. Guangzhou ISP/device verification is still required.",
   "xray_core_test": {
-    "updated_at_utc": "2026-12-31T00:05:32Z",
+    "updated_at_utc": "2026-12-31T06:19:49Z",
     "method": "Xray Core local SOCKS inbound + HTTPS request through each Xray-exportable outbound",
-    "eligible": 256,
-    "passed": 249,
-    "failed": 7,
+    "eligible": 253,
+    "passed": 245,
+    "failed": 8,
     "concurrency": 8,
     "failure_categories": {
-      "Xray exited": 7
+      "Xray exited": 8
     },
     "failure_samples": [
       {
-        "tag": "🇩🇪 Germany 012",
+        "tag": "🇧🇬 Bulgaria 01",
         "type": "shadowsocks",
-        "detail": "Xray exited: Xray 26.10.21 (Xray, Penetrates Everything.) 1b1647c (go1.27.3 linux/amd64) A unified platform for anti-censorship. 2026/12/31 00:04:49.509230 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-s8_6l6j_/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-s8_6l6j_/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol shadowsocks > infra/conf: unknown ciph"
+        "detail": "Xray exited: Xray 26.10.21 (Xray, Penetrates Everything.) 1b1647c (go1.27.3 linux/amd64) A unified platform for anti-censorship. Failed to start: main: failed to load config files: [/tmp/xray-check-ebnrjrda/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol shadowsocks > infra/conf: unknown cipher method: aes-256-cfb "
       },
       {
-        "tag": "🇱🇹 Lithuania 01",
+        "tag": "🇩🇪 Germany 024",
         "type": "shadowsocks",
-        "detail": "Xray exited: Xray 26.10.21 (Xray, Penetrates Everything.) 1b1647c (go1.27.3 linux/amd64) A unified platform for anti-censorship. 2026/12/31 00:05:04.598938 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-y02hi2p0/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-y02hi2p0/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol shadowsocks > infra/conf: unknown ciph"
+        "detail": "Xray exited: Xray 26.10.21 (Xray, Penetrates Everything.) 1b1647c (go1.27.3 linux/amd64) A unified platform for anti-censorship. Failed to start: main: failed to load config files: [/tmp/xray-check-izaa1sge/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol shadowsocks > infra/conf: unknown cipher method: rc4-md5 "
       },
       {
-        "tag": "🇳🇱 Netherlands 16",
+        "tag": "🇬🇧 United Kingdom 14",
         "type": "shadowsocks",
-        "detail": "Xray exited: Xray 26.10.21 (Xray, Penetrates Everything.) 1b1647c (go1.27.3 linux/amd64) A unified platform for anti-censorship. 2026/12/31 00:05:07.318932 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-gen8ophq/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-gen8ophq/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol shadowsocks > infra/conf: unknown ciph"
+        "detail": "Xray exited: Xray 26.10.21 (Xray, Penetrates Everything.) 1b1647c (go1.27.3 linux/amd64) A unified platform for anti-censorship. 2026/12/31 06:19:20.295805 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-frg0kw16/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-frg0kw16/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol shadowsocks > infra/conf: unknown ciph"
+      },
+      {
+        "tag": "🇵🇱 Poland 01",
+        "type": "shadowsocks",
+        "detail": "Xray exited: Xray 26.10.21 (Xray, Penetrates Everything.) 1b1647c (go1.27.3 linux/amd64) A unified platform for anti-censorship. 2026/12/31 06:19:25.862417 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-uyn24lfa/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-uyn24lfa/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol shadowsocks > infra/conf: unknown ciph"
       },
       {
         "tag": "shadowsocks-1870576350",
         "type": "shadowsocks",
-        "detail": "Xray exited: Xray 26.10.21 (Xray, Penetrates Everything.) 1b1647c (go1.27.3 linux/amd64) A unified platform for anti-censorship. 2026/12/31 00:05:11.600088 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-4gbdt3fz/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-4gbdt3fz/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol shadowsocks > infra/conf: unknown ciph"
+        "detail": "Xray exited: Xray 26.10.21 (Xray, Penetrates Everything.) 1b1647c (go1.27.3 linux/amd64) A unified platform for anti-censorship. 2026/12/31 06:19:27.269075 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-tibx8owq/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-tibx8owq/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build outbound handler for protocol shadowsocks > infra/conf: unknown ciph"
       },
       {
         "tag": "trojan-2150855425",
         "type": "trojan",
-        "detail": "Xray exited: .21 (Xray, Penetrates Everything.) 1b1647c (go1.27.3 linux/amd64) A unified platform for anti-censorship. 2026/12/31 00:05:20.802075 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-3te008hg/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-3te008hg/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build stream settings for outbound detour > infra/conf: Failed to build TLS config. "
+        "detail": "Xray exited: .21 (Xray, Penetrates Everything.) 1b1647c (go1.27.3 linux/amd64) A unified platform for anti-censorship. 2026/12/31 06:19:37.216100 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-oj_aazd_/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-oj_aazd_/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build stream settings for outbound detour > infra/conf: Failed to build TLS config. "
       },
       {
         "tag": "vless-2155457302",
         "type": "vless",
-        "detail": "Xray exited: .21 (Xray, Penetrates Everything.) 1b1647c (go1.27.3 linux/amd64) A unified platform for anti-censorship. 2026/12/31 00:05:22.559470 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-0w6vkw3o/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-0w6vkw3o/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build stream settings for outbound detour > infra/conf: Failed to build TLS config. "
+        "detail": "Xray exited: .21 (Xray, Penetrates Everything.) 1b1647c (go1.27.3 linux/amd64) A unified platform for anti-censorship. 2026/12/31 06:19:39.347705 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-hx5uj2tc/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-hx5uj2tc/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build stream settings for outbound detour > infra/conf: Failed to build TLS config. "
       },
       {
         "tag": "vless-2170213989",
         "type": "vless",
-        "detail": "Xray exited: .21 (Xray, Penetrates Everything.) 1b1647c (go1.27.3 linux/amd64) A unified platform for anti-censorship. 2026/12/31 00:05:23.231264 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-wwl2qe5i/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-wwl2qe5i/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build stream settings for outbound detour > infra/conf: Failed to build TLS config. "
+        "detail": "Xray exited: .21 (Xray, Penetrates Everything.) 1b1647c (go1.27.3 linux/amd64) A unified platform for anti-censorship. 2026/12/31 06:19:39.686158 [Info] infra/conf/serial: Reading config: &{Name:/tmp/xray-check-mv6ok24u/config.json Format:json} Failed to start: main: failed to load config files: [/tmp/xray-check-mv6ok24u/config.json] > infra/conf: failed to build outbound config with tag  > infra/conf: failed to build stream settings for outbound detour > infra/conf: Failed to build TLS config. "
       }
     ],
     "test_urls": [
