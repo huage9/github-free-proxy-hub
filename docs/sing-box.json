@@ -1174,20 +1174,12 @@
       "tag": "Free-Nodes-Radar---recommended-tested-nodes--Netherland-13"
     },
     {
-      "server": "193.29.139.235",
-      "server_port": 443,
-      "type": "shadowsocks",
-      "method": "chacha20-ietf-poly1305",
-      "password": "oZIoA69Q8yhcQV8ka3Pa3A",
-      "tag": "Free-Nodes-Radar---recommended-tested-nodes--Netherland-14"
-    },
-    {
       "server": "95.155.131.54",
       "server_port": 19999,
       "type": "shadowsocks",
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "tag": "Free-Nodes-Radar---recommended-tested-nodes--Netherland-15"
+      "tag": "Free-Nodes-Radar---recommended-tested-nodes--Netherland-14"
     },
     {
       "server": "50.7.38.243",
@@ -1199,7 +1191,7 @@
         "server_name": "promo.betust.net",
         "insecure": true
       },
-      "tag": "Free-Nodes-Radar---recommended-tested-nodes--Netherland-16"
+      "tag": "Free-Nodes-Radar---recommended-tested-nodes--Netherland-15"
     },
     {
       "server": "82.38.31.217",
@@ -1207,7 +1199,7 @@
       "type": "shadowsocks",
       "method": "chacha20-ietf-poly1305",
       "password": "k1dBOmOB4oqi7Ump37a1bQ",
-      "tag": "Free-Nodes-Radar---recommended-tested-nodes--Netherland-17"
+      "tag": "Free-Nodes-Radar---recommended-tested-nodes--Netherland-16"
     },
     {
       "server": "95.155.131.135",
@@ -1215,7 +1207,7 @@
       "type": "shadowsocks",
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "tag": "Free-Nodes-Radar---recommended-tested-nodes--Netherland-18"
+      "tag": "Free-Nodes-Radar---recommended-tested-nodes--Netherland-17"
     },
     {
       "server": "promo.betust.net",
@@ -1226,7 +1218,7 @@
         "enabled": true,
         "server_name": "promo.betust.net"
       },
-      "tag": "Free-Nodes-Radar---recommended-tested-nodes--Netherland-19"
+      "tag": "Free-Nodes-Radar---recommended-tested-nodes--Netherland-18"
     },
     {
       "server": "95.155.131.72",
@@ -1234,7 +1226,7 @@
       "type": "shadowsocks",
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "tag": "Free-Nodes-Radar---recommended-tested-nodes--Netherland-20"
+      "tag": "Free-Nodes-Radar---recommended-tested-nodes--Netherland-19"
     },
     {
       "server": "193.29.139.198",
@@ -1242,7 +1234,7 @@
       "type": "shadowsocks",
       "method": "chacha20-ietf-poly1305",
       "password": "k1dBOmOB4oqi7Ump37a1bQ",
-      "tag": "Free-Nodes-Radar---recommended-tested-nodes--Netherland-21"
+      "tag": "Free-Nodes-Radar---recommended-tested-nodes--Netherland-20"
     },
     {
       "server": "promo.betust.net",
@@ -1254,7 +1246,7 @@
         "server_name": "127.0.0.1",
         "insecure": true
       },
-      "tag": "Free-Nodes-Radar---recommended-tested-nodes--Netherland-22"
+      "tag": "Free-Nodes-Radar---recommended-tested-nodes--Netherland-21"
     },
     {
       "server": "82.38.31.216",
@@ -1262,15 +1254,7 @@
       "type": "shadowsocks",
       "method": "chacha20-ietf-poly1305",
       "password": "k1dBOmOB4oqi7Ump37a1bQ",
-      "tag": "Free-Nodes-Radar---recommended-tested-nodes--Netherland-23"
-    },
-    {
-      "server": "82.38.31.185",
-      "server_port": 8080,
-      "type": "shadowsocks",
-      "method": "chacha20-ietf-poly1305",
-      "password": "k1dBOmOB4oqi7Ump37a1bQ",
-      "tag": "Free-Nodes-Radar---recommended-tested-nodes--Netherland-24"
+      "tag": "Free-Nodes-Radar---recommended-tested-nodes--Netherland-22"
     },
     {
       "server": "82.38.31.183",
@@ -1278,7 +1262,7 @@
       "type": "shadowsocks",
       "method": "chacha20-ietf-poly1305",
       "password": "k1dBOmOB4oqi7Ump37a1bQ",
-      "tag": "Free-Nodes-Radar---recommended-tested-nodes--Netherland-25"
+      "tag": "Free-Nodes-Radar---recommended-tested-nodes--Netherland-23"
     },
     {
       "server": "217.217.212.36",
@@ -1286,7 +1270,7 @@
       "type": "shadowsocks",
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "tag": "Free-Nodes-Radar---recommended-tested-nodes--Netherland-26"
+      "tag": "Free-Nodes-Radar---recommended-tested-nodes--Netherland-24"
     },
     {
       "server": "82.38.31.47",
@@ -1294,7 +1278,7 @@
       "type": "shadowsocks",
       "method": "chacha20-ietf-poly1305",
       "password": "oZIoA69Q8yhcQV8ka3Pa3A",
-      "tag": "Free-Nodes-Radar---recommended-tested-nodes--Netherland-27"
+      "tag": "Free-Nodes-Radar---recommended-tested-nodes--Netherland-25"
     },
     {
       "server": "82.23.165.24",
@@ -1307,7 +1291,7 @@
         "enabled": true,
         "server_name": "xmfhlpy.com"
       },
-      "tag": "Free-Nodes-Radar---recommended-tested-nodes--Netherland-28"
+      "tag": "Free-Nodes-Radar---recommended-tested-nodes--Netherland-26"
     },
     {
       "server": "82.38.31.218",
@@ -1315,7 +1299,7 @@
       "type": "shadowsocks",
       "method": "chacha20-ietf-poly1305",
       "password": "k1dBOmOB4oqi7Ump37a1bQ",
-      "tag": "Free-Nodes-Radar---recommended-tested-nodes--Netherland-29"
+      "tag": "Free-Nodes-Radar---recommended-tested-nodes--Netherland-27"
     },
     {
       "server": "217.30.10.44",
@@ -3444,8 +3428,6 @@
         "Free-Nodes-Radar---recommended-tested-nodes--Netherland-25",
         "Free-Nodes-Radar---recommended-tested-nodes--Netherland-26",
         "Free-Nodes-Radar---recommended-tested-nodes--Netherland-27",
-        "Free-Nodes-Radar---recommended-tested-nodes--Netherland-28",
-        "Free-Nodes-Radar---recommended-tested-nodes--Netherland-29",
         "Free-Nodes-Radar---recommended-tested-nodes--Poland-01",
         "Free-Nodes-Radar---recommended-tested-nodes--Poland-02",
         "Free-Nodes-Radar---recommended-tested-nodes--Poland-03",
@@ -3746,8 +3728,6 @@
         "Free-Nodes-Radar---recommended-tested-nodes--Netherland-25",
         "Free-Nodes-Radar---recommended-tested-nodes--Netherland-26",
         "Free-Nodes-Radar---recommended-tested-nodes--Netherland-27",
-        "Free-Nodes-Radar---recommended-tested-nodes--Netherland-28",
-        "Free-Nodes-Radar---recommended-tested-nodes--Netherland-29",
         "Free-Nodes-Radar---recommended-tested-nodes--Poland-01",
         "Free-Nodes-Radar---recommended-tested-nodes--Poland-02",
         "Free-Nodes-Radar---recommended-tested-nodes--Poland-03",
